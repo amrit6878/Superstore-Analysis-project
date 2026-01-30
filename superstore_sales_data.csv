@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Ship_Date,Customer_Name,Segment,Country,Region,State,City,Category,Sub_Category,Sales,Profit,Quantity,Discount
+US-2022-100000,2024-12-19,2024-12-26,David Rodriguez,Corporate,United States,East,Pennsylvania,Philadelphia,Office Supplies,Paper,37.71,5.37,2,0.15
+US-2022-100001,2023-08-25,2023-08-28,Emily Lopez,Consumer,United States,East,New York,New York City,Office Supplies,Storage,110.78,28.29,5,0.25
+US-2022-100002,2024-10-23,2024-10-26,Jennifer Jones,Consumer,United States,South,North Carolina,Charlotte,Office Supplies,Binders,80.26,31.27,9,0.15
+US-2022-100003,2024-07-30,2024-07-31,Amanda Smith,Consumer,United States,East,Pennsylvania,Harrisburg,Furniture,Bookcases,304.64,27.92,2,0.2
+US-2022-100004,2023-09-02,2023-09-08,Ashley Smith,Corporate,United States,Central,Illinois,Springfield,Furniture,Bookcases,2391.67,339.15,7,0.0
+US-2022-100005,2024-05-27,2024-05-29,Melissa Garcia,Corporate,United States,West,Arizona,Phoenix,Technology,Phones,556.26,145.8,1,0.0
+US-2022-100006,2024-05-16,2024-05-21,Michael Hernandez,Consumer,United States,Central,Texas,Dallas,Furniture,Furnishings,117.48,6.14,1,0.0
+US-2022-100007,2022-04-02,2022-04-05,Christopher Johnson,Corporate,United States,East,Massachusetts,Boston,Office Supplies,Envelopes,277.42,64.32,10,0.25
+US-2022-100008,2024-09-02,2024-09-07,Melissa Anderson,Corporate,United States,East,New Jersey,Newark,Office Supplies,Storage,70.5,17.47,2,0.25
+US-2022-100009,2022-06-24,2022-06-28,Amanda Jones,Home Office,United States,West,Arizona,Phoenix,Office Supplies,Paper,207.05,38.21,4,0.15
+US-2022-100010,2023-05-02,2023-05-03,Jennifer Smith,Home Office,United States,South,Georgia,Savannah,Office Supplies,Binders,101.6,40.68,6,0.2
+US-2022-100011,2022-02-27,2022-02-28,James Wilson,Home Office,United States,West,Arizona,Tucson,Technology,Phones,3944.17,492.63,7,0.25
+US-2022-100012,2022-02-28,2022-03-06,Sarah Jones,Home Office,United States,East,Virginia,Norfolk,Furniture,Bookcases,422.3,26.96,7,0.25
+US-2022-100013,2024-02-08,2024-02-10,William Lopez,Corporate,United States,East,New York,Rochester,Office Supplies,Envelopes,120.27,34.89,4,0.25
+US-2022-100014,2022-10-16,2022-10-19,Jessica Johnson,Home Office,United States,South,Georgia,Augusta,Technology,Machines,840.7,90.04,5,0.25
+US-2022-100015,2022-07-11,2022-07-12,Christopher Wilson,Corporate,United States,Central,Ohio,Columbus,Office Supplies,Fasteners,42.51,3.01,7,0.2
+US-2022-100016,2022-12-20,2022-12-25,Amanda Rodriguez,Home Office,United States,South,Louisiana,Shreveport,Technology,Phones,590.72,62.3,3,0.25
+US-2022-100017,2023-07-18,2023-07-22,William Thomas,Consumer,United States,South,North Carolina,Charlotte,Furniture,Chairs,2187.92,52.28,9,0.25
+US-2022-100018,2024-11-17,2024-11-18,Amanda Lopez,Consumer,United States,Central,Texas,San Antonio,Office Supplies,Paper,58.98,23.99,3,0.25
+US-2022-100019,2023-07-21,2023-07-23,Sarah Jones,Home Office,United States,Central,Wisconsin,Milwaukee,Technology,Computers,1694.26,202.3,1,0.25
+US-2022-100020,2023-03-17,2023-03-22,Sarah Williams,Home Office,United States,West,Arizona,Phoenix,Furniture,Furnishings,1636.95,74.06,8,0.2
+US-2022-100021,2024-09-01,2024-09-05,Michael Brown,Corporate,United States,Central,Ohio,Cleveland,Furniture,Chairs,681.59,70.99,3,0.1
+US-2022-100022,2024-12-06,2024-12-09,Michael Jones,Corporate,United States,East,Massachusetts,Boston,Office Supplies,Fasteners,78.34,7.37,5,0.25
+US-2022-100023,2023-07-07,2023-07-09,Daniel Anderson,Corporate,United States,South,Tennessee,Knoxville,Technology,Phones,1288.51,230.75,4,0.15
+US-2022-100024,2024-07-10,2024-07-15,David Anderson,Consumer,United States,Central,Michigan,Grand Rapids,Technology,Machines,2396.81,310.3,5,0.25
+US-2022-100025,2022-09-03,2022-09-09,Emily Davis,Consumer,United States,West,Nevada,Las Vegas,Office Supplies,Appliances,230.0,81.53,2,0.15
+US-2022-100026,2022-06-13,2022-06-17,Jessica Anderson,Home Office,United States,South,Florida,Tampa,Furniture,Chairs,7714.19,1161.39,9,0.0
+US-2022-100027,2023-03-12,2023-03-15,David Brown,Consumer,United States,South,Florida,Jacksonville,Furniture,Tables,2031.02,218.41,8,0.1
+US-2022-100028,2022-04-11,2022-04-18,Melissa Thomas,Corporate,United States,South,Florida,Jacksonville,Technology,Accessories,111.3,32.76,1,0.15
+US-2022-100029,2023-02-18,2023-02-19,David Rodriguez,Home Office,United States,West,Oregon,Eugene,Technology,Accessories,869.03,211.1,3,0.0
+US-2022-100030,2022-06-13,2022-06-19,Sarah Williams,Corporate,United States,West,California,San Francisco,Technology,Machines,1399.84,330.55,3,0.0
+US-2022-100031,2024-03-16,2024-03-20,Melissa Davis,Home Office,United States,South,Florida,Tampa,Office Supplies,Envelopes,173.88,49.36,5,0.0
+US-2022-100032,2023-03-24,2023-03-27,John Lopez,Consumer,United States,West,Oregon,Salem,Technology,Phones,1447.45,359.94,4,0.0
+US-2022-100033,2024-04-19,2024-04-25,Christopher Smith,Consumer,United States,South,Florida,Tampa,Technology,Accessories,2089.84,320.12,10,0.2
+US-2022-100034,2024-12-17,2024-12-22,Jennifer Davis,Home Office,United States,Central,Wisconsin,Milwaukee,Furniture,Bookcases,1379.75,188.17,7,0.0
+US-2022-100035,2022-04-29,2022-05-05,Christopher Thomas,Corporate,United States,Central,Michigan,Grand Rapids,Technology,Computers,6137.3,1550.4,6,0.0
+US-2022-100036,2023-08-08,2023-08-13,Ashley Thomas,Home Office,United States,West,Washington,Seattle,Furniture,Tables,2587.32,184.34,10,0.15
+US-2022-100037,2023-06-22,2023-06-25,Emily Jones,Home Office,United States,South,North Carolina,Raleigh,Office Supplies,Art,108.59,22.4,2,0.0
+US-2022-100038,2023-03-17,2023-03-23,Daniel Brown,Consumer,United States,West,Nevada,Las Vegas,Furniture,Furnishings,1196.35,165.57,8,0.0
+US-2022-100039,2023-06-01,2023-06-05,Christopher Johnson,Home Office,United States,West,Arizona,Phoenix,Technology,Computers,2829.73,429.03,2,0.2
+US-2022-100040,2024-01-20,2024-01-26,Daniel Lopez,Corporate,United States,East,Virginia,Richmond,Office Supplies,Paper,33.77,10.27,1,0.0
+US-2022-100041,2022-09-25,2022-10-01,Daniel Garcia,Home Office,United States,South,Georgia,Atlanta,Office Supplies,Envelopes,447.81,157.95,9,0.0
+US-2022-100042,2022-02-24,2022-02-27,Sarah Lopez,Home Office,United States,Central,Texas,San Antonio,Technology,Phones,4260.93,1061.9,7,0.0
+US-2022-100043,2024-02-06,2024-02-09,William Garcia,Home Office,United States,East,Pennsylvania,Harrisburg,Technology,Phones,1517.19,219.38,8,0.2
+US-2022-100044,2024-01-27,2024-01-29,Emily Smith,Consumer,United States,East,New York,Buffalo,Furniture,Chairs,1748.67,274.1,8,0.0
+US-2022-100045,2024-06-24,2024-06-27,Jennifer Rodriguez,Consumer,United States,Central,Ohio,Cleveland,Technology,Computers,9977.7,2512.53,4,0.0
+US-2022-100046,2022-08-25,2022-09-01,Robert Brown,Corporate,United States,South,Georgia,Savannah,Furniture,Bookcases,967.86,134.33,9,0.0
+US-2022-100047,2023-10-19,2023-10-21,James Garcia,Home Office,United States,South,North Carolina,Charlotte,Furniture,Chairs,6149.27,148.56,10,0.25
+US-2022-100048,2024-03-03,2024-03-06,Jessica Davis,Consumer,United States,West,California,San Diego,Office Supplies,Paper,43.66,22.69,3,0.0
+US-2022-100049,2023-08-31,2023-09-06,Emily Lopez,Home Office,United States,Central,Illinois,Chicago,Technology,Accessories,154.06,40.61,10,0.1
+US-2022-100050,2023-06-12,2023-06-18,Jessica Wilson,Corporate,United States,West,Washington,Seattle,Technology,Phones,2929.18,375.15,9,0.25
+US-2022-100051,2022-07-28,2022-08-02,Robert Miller,Home Office,United States,Central,Texas,Austin,Office Supplies,Appliances,131.39,44.21,1,0.0
+US-2022-100052,2022-06-04,2022-06-11,William Smith,Corporate,United States,Central,Ohio,Columbus,Office Supplies,Appliances,542.33,172.24,2,0.1
+US-2022-100053,2024-10-22,2024-10-29,David Garcia,Consumer,United States,South,North Carolina,Raleigh,Office Supplies,Binders,76.49,23.1,8,0.0
+US-2022-100054,2024-05-20,2024-05-27,Jennifer Williams,Home Office,United States,West,Nevada,Reno,Furniture,Furnishings,300.12,11.77,8,0.2
+US-2022-100055,2022-09-22,2022-09-25,Robert Brown,Consumer,United States,South,North Carolina,Raleigh,Furniture,Chairs,523.65,60.82,1,0.0
+US-2022-100056,2022-01-16,2022-01-20,John Lopez,Home Office,United States,East,Massachusetts,Springfield,Technology,Accessories,95.07,38.06,1,0.0
+US-2022-100057,2022-01-22,2022-01-26,Jessica Miller,Consumer,United States,South,North Carolina,Greensboro,Technology,Phones,6857.57,1363.63,8,0.1
+US-2022-100058,2022-09-09,2022-09-15,Ashley Martinez,Corporate,United States,South,Florida,Orlando,Furniture,Bookcases,2328.84,360.51,9,0.0
+US-2022-100059,2022-05-12,2022-05-16,James Smith,Consumer,United States,South,Georgia,Savannah,Furniture,Tables,838.61,60.62,1,0.15
+US-2022-100060,2023-12-14,2023-12-21,Jessica Jones,Home Office,United States,East,New Jersey,Trenton,Office Supplies,Appliances,1244.62,347.63,5,0.15
+US-2022-100061,2023-03-16,2023-03-18,John Lopez,Consumer,United States,Central,Illinois,Springfield,Office Supplies,Labels,133.46,46.44,8,0.0
+US-2022-100062,2023-11-02,2023-11-09,Daniel Johnson,Home Office,United States,West,Nevada,Las Vegas,Technology,Machines,1488.21,375.7,5,0.0
+US-2022-100063,2024-05-20,2024-05-27,Jessica Thomas,Consumer,United States,South,Georgia,Savannah,Furniture,Chairs,1366.7,111.0,4,0.15
+US-2022-100064,2024-12-07,2024-12-13,Emily Thomas,Consumer,United States,East,Virginia,Virginia Beach,Office Supplies,Labels,48.89,28.72,2,0.0
+US-2022-100065,2024-08-13,2024-08-14,Melissa Garcia,Consumer,United States,West,Nevada,Reno,Office Supplies,Envelopes,91.45,16.39,3,0.15
+US-2022-100066,2023-02-28,2023-03-07,James Williams,Consumer,United States,West,California,Los Angeles,Technology,Accessories,367.13,39.9,3,0.25
+US-2022-100067,2024-07-16,2024-07-21,William Thomas,Home Office,United States,South,Florida,Miami,Technology,Machines,4005.82,501.25,8,0.25
+US-2022-100068,2024-08-17,2024-08-22,John Lopez,Home Office,United States,East,Virginia,Virginia Beach,Office Supplies,Fasteners,108.99,31.19,10,0.0
+US-2022-100069,2023-11-26,2023-11-30,Christopher Hernandez,Consumer,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Fasteners,71.25,-1.97,8,0.2
+US-2022-100070,2024-06-21,2024-06-28,Michael Williams,Home Office,United States,Central,Illinois,Naperville,Technology,Machines,3416.87,416.09,10,0.25
+US-2022-100071,2023-05-29,2023-05-31,Christopher Anderson,Home Office,United States,Central,Ohio,Columbus,Technology,Machines,3457.21,704.3,9,0.1
+US-2022-100072,2022-02-07,2022-02-08,James Wilson,Consumer,United States,Central,Illinois,Springfield,Technology,Machines,1632.15,213.79,9,0.25
+US-2022-100073,2022-03-16,2022-03-22,Daniel Jones,Corporate,United States,South,Georgia,Savannah,Furniture,Tables,1089.04,9.41,2,0.25
+US-2022-100074,2024-12-10,2024-12-13,Christopher Davis,Home Office,United States,West,Nevada,Las Vegas,Office Supplies,Fasteners,40.27,7.79,4,0.25
+US-2022-100075,2024-12-21,2024-12-24,John Williams,Home Office,United States,East,Pennsylvania,Philadelphia,Technology,Computers,5471.31,1368.64,8,0.0
+US-2022-100076,2022-02-28,2022-03-02,Michael Davis,Consumer,United States,Central,Wisconsin,Madison,Furniture,Furnishings,2020.07,204.71,7,0.1
+US-2022-100077,2024-11-26,2024-12-01,Emily Smith,Home Office,United States,South,Georgia,Atlanta,Furniture,Furnishings,251.44,56.17,1,0.0
+US-2022-100078,2023-03-05,2023-03-11,Sarah Thomas,Home Office,United States,South,Florida,Orlando,Office Supplies,Binders,58.83,26.6,2,0.1
+US-2022-100079,2024-10-21,2024-10-26,Melissa Jones,Home Office,United States,West,Washington,Tacoma,Technology,Phones,5122.87,1299.2,10,0.0
+US-2022-100080,2024-01-01,2024-01-03,James Rodriguez,Home Office,United States,Central,Wisconsin,Madison,Technology,Phones,1484.16,188.84,3,0.25
+US-2022-100081,2022-05-03,2022-05-04,Jessica Williams,Corporate,United States,West,Arizona,Tucson,Technology,Machines,2331.3,344.8,8,0.2
+US-2022-100082,2024-01-14,2024-01-18,James Johnson,Home Office,United States,Central,Michigan,Lansing,Furniture,Chairs,6784.93,1009.01,8,0.0
+US-2022-100083,2024-02-29,2024-03-07,Robert Miller,Corporate,United States,South,Louisiana,Baton Rouge,Technology,Computers,2594.76,317.66,4,0.25
+US-2022-100084,2023-04-26,2023-04-28,Melissa Miller,Corporate,United States,West,Washington,Tacoma,Office Supplies,Fasteners,39.25,20.09,8,0.2
+US-2022-100085,2024-01-25,2024-01-30,David Brown,Home Office,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Art,513.17,195.06,9,0.0
+US-2022-100086,2022-06-06,2022-06-08,Michael Lopez,Home Office,United States,West,Oregon,Salem,Office Supplies,Labels,99.47,30.1,3,0.0
+US-2022-100087,2024-09-17,2024-09-21,John Brown,Corporate,United States,Central,Ohio,Columbus,Technology,Machines,3724.73,920.5,10,0.0
+US-2022-100088,2024-11-14,2024-11-18,Sarah Miller,Home Office,United States,South,North Carolina,Greensboro,Technology,Accessories,188.98,31.85,7,0.1
+US-2022-100089,2022-04-07,2022-04-13,Jessica Lopez,Consumer,United States,South,North Carolina,Charlotte,Office Supplies,Envelopes,81.41,8.98,3,0.0
+US-2022-100090,2022-11-12,2022-11-14,Emily Hernandez,Consumer,United States,East,New Jersey,Newark,Office Supplies,Envelopes,167.58,40.97,4,0.1
+US-2022-100091,2024-02-04,2024-02-10,Ashley Hernandez,Consumer,United States,West,California,Los Angeles,Furniture,Furnishings,2047.45,296.34,9,0.0
+US-2022-100092,2023-08-11,2023-08-15,Michael Hernandez,Corporate,United States,Central,Illinois,Springfield,Office Supplies,Art,67.06,27.32,7,0.25
+US-2022-100093,2023-10-01,2023-10-05,Jennifer Rodriguez,Consumer,United States,South,Georgia,Savannah,Furniture,Tables,905.02,117.23,3,0.0
+US-2022-100094,2022-02-01,2022-02-04,Michael Hernandez,Corporate,United States,West,Nevada,Henderson,Technology,Phones,1025.48,224.35,2,0.1
+US-2022-100095,2022-01-10,2022-01-12,Ashley Garcia,Corporate,United States,Central,Texas,Austin,Furniture,Furnishings,147.44,13.26,1,0.2
+US-2022-100096,2023-02-28,2023-03-04,Amanda Williams,Corporate,United States,East,New York,Albany,Technology,Phones,6099.57,1523.88,6,0.0
+US-2022-100097,2023-12-07,2023-12-08,Jessica Miller,Consumer,United States,South,North Carolina,Charlotte,Technology,Phones,3855.66,784.46,4,0.1
+US-2022-100098,2022-11-22,2022-11-25,Jessica Anderson,Consumer,United States,Central,Michigan,Lansing,Office Supplies,Envelopes,91.5,17.11,3,0.0
+US-2022-100099,2024-06-30,2024-07-04,Daniel Hernandez,Consumer,United States,Central,Illinois,Naperville,Technology,Accessories,1155.43,236.45,5,0.1
+US-2022-100100,2024-06-13,2024-06-16,Jennifer Thomas,Home Office,United States,West,Nevada,Las Vegas,Furniture,Chairs,3204.07,146.23,10,0.2
+US-2022-100101,2023-10-28,2023-10-31,David Thomas,Corporate,United States,East,Virginia,Virginia Beach,Technology,Accessories,565.57,150.48,10,0.0
+US-2022-100102,2023-01-18,2023-01-22,Jessica Lopez,Consumer,United States,West,Washington,Spokane,Furniture,Bookcases,3760.83,554.64,9,0.0
+US-2022-100103,2024-11-25,2024-12-02,James Smith,Consumer,United States,Central,Illinois,Naperville,Office Supplies,Appliances,473.72,136.1,2,0.1
+US-2022-100104,2024-03-18,2024-03-20,Christopher Davis,Corporate,United States,East,New York,Albany,Technology,Phones,5352.39,1354.8,9,0.0
+US-2022-100105,2022-03-28,2022-04-04,Christopher Davis,Home Office,United States,South,North Carolina,Charlotte,Office Supplies,Appliances,711.15,179.55,7,0.2
+US-2022-100106,2023-09-23,2023-09-30,Ashley Anderson,Home Office,United States,East,New York,Buffalo,Furniture,Furnishings,1623.8,240.17,7,0.0
+US-2022-100107,2022-02-07,2022-02-10,Robert Miller,Home Office,United States,Central,Ohio,Columbus,Office Supplies,Binders,118.99,17.38,7,0.25
+US-2022-100108,2024-11-18,2024-11-22,James Lopez,Consumer,United States,West,Washington,Spokane,Furniture,Furnishings,634.75,30.37,5,0.15
+US-2022-100109,2024-12-21,2024-12-27,David Brown,Consumer,United States,East,Massachusetts,Boston,Office Supplies,Paper,8.92,-14.97,1,0.2
+US-2022-100110,2024-12-05,2024-12-07,Sarah Lopez,Corporate,United States,West,Arizona,Tucson,Furniture,Tables,7377.89,1099.57,9,0.0
+US-2022-100111,2024-11-23,2024-11-27,Melissa Thomas,Home Office,United States,West,Washington,Spokane,Furniture,Chairs,232.56,43.42,1,0.0
+US-2022-100112,2024-04-28,2024-05-02,Michael Johnson,Consumer,United States,East,New York,Rochester,Technology,Machines,1886.03,470.06,5,0.0
+US-2022-100113,2022-03-11,2022-03-16,Jessica Smith,Home Office,United States,South,Tennessee,Memphis,Technology,Phones,2825.79,709.34,3,0.0
+US-2022-100114,2022-06-05,2022-06-06,Michael Martinez,Home Office,United States,East,Pennsylvania,Harrisburg,Furniture,Tables,3304.65,337.04,4,0.1
+US-2022-100115,2023-03-13,2023-03-18,John Wilson,Corporate,United States,Central,Texas,Dallas,Office Supplies,Envelopes,241.9,66.07,10,0.25
+US-2022-100116,2024-11-19,2024-11-20,Robert Rodriguez,Home Office,United States,West,Washington,Tacoma,Technology,Machines,4677.57,1172.96,8,0.0
+US-2022-100117,2024-12-31,2025-01-03,Jessica Thomas,Home Office,United States,Central,Illinois,Naperville,Technology,Phones,569.63,134.37,1,0.0
+US-2022-100118,2022-04-05,2022-04-11,Amanda Miller,Home Office,United States,East,Virginia,Richmond,Technology,Machines,3325.46,413.71,9,0.25
+US-2022-100119,2022-04-23,2022-04-27,Amanda Davis,Consumer,United States,East,Pennsylvania,Harrisburg,Furniture,Bookcases,2838.81,435.17,8,0.0
+US-2022-100120,2023-10-26,2023-11-02,Ashley Martinez,Home Office,United States,East,Pennsylvania,Philadelphia,Technology,Machines,2057.2,264.85,9,0.25
+US-2022-100121,2022-07-17,2022-07-20,William Martinez,Home Office,United States,Central,Michigan,Lansing,Technology,Computers,3635.29,619.4,5,0.15
+US-2022-100122,2024-08-08,2024-08-10,Jennifer Jones,Corporate,United States,West,California,San Diego,Technology,Phones,3615.94,649.22,4,0.15
+US-2022-100123,2022-09-24,2022-09-27,John Hernandez,Consumer,United States,South,North Carolina,Charlotte,Office Supplies,Fasteners,99.46,29.95,9,0.2
+US-2022-100124,2024-03-30,2024-04-06,Jennifer Davis,Consumer,United States,East,Pennsylvania,Pittsburgh,Technology,Accessories,17.29,-12.5,1,0.0
+US-2022-100125,2023-02-27,2023-03-05,John Williams,Home Office,United States,East,Massachusetts,Springfield,Furniture,Furnishings,372.97,53.32,2,0.1
+US-2022-100126,2024-03-22,2024-03-25,Sarah Garcia,Consumer,United States,South,Tennessee,Knoxville,Technology,Accessories,927.06,234.26,5,0.0
+US-2022-100127,2023-04-22,2023-04-29,David Jones,Corporate,United States,West,Oregon,Salem,Technology,Machines,673.34,185.63,2,0.0
+US-2022-100128,2022-06-29,2022-07-03,James Brown,Corporate,United States,West,Arizona,Tucson,Office Supplies,Paper,38.64,-3.37,1,0.1
+US-2022-100129,2024-05-10,2024-05-14,Sarah Jones,Consumer,United States,East,New York,Rochester,Office Supplies,Binders,42.66,5.74,2,0.0
+US-2022-100130,2022-02-11,2022-02-13,Amanda Williams,Home Office,United States,South,Florida,Jacksonville,Furniture,Bookcases,263.99,0.37,4,0.2
+US-2022-100131,2024-05-06,2024-05-07,Amanda Davis,Consumer,United States,East,Massachusetts,Boston,Office Supplies,Labels,26.2,14.69,3,0.0
+US-2022-100132,2023-02-17,2023-02-22,Melissa Anderson,Corporate,United States,South,Georgia,Savannah,Technology,Accessories,213.74,55.21,2,0.1
+US-2022-100133,2024-05-27,2024-06-01,Jennifer Wilson,Corporate,United States,South,Tennessee,Nashville,Office Supplies,Fasteners,46.71,31.09,5,0.15
+US-2022-100134,2023-11-06,2023-11-11,William Anderson,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Paper,187.97,52.34,10,0.0
+US-2022-100135,2024-01-19,2024-01-24,Ashley Lopez,Consumer,United States,East,New York,Rochester,Furniture,Chairs,4769.55,729.86,6,0.0
+US-2022-100136,2023-05-18,2023-05-19,Jessica Martinez,Home Office,United States,East,New Jersey,Newark,Technology,Accessories,125.7,35.26,1,0.0
+US-2022-100137,2024-12-30,2024-12-31,Jennifer Davis,Home Office,United States,Central,Ohio,Cleveland,Furniture,Tables,4040.14,617.59,4,0.0
+US-2022-100138,2023-01-06,2023-01-09,Melissa Martinez,Consumer,United States,Central,Texas,San Antonio,Office Supplies,Fasteners,123.69,26.85,10,0.25
+US-2022-100139,2023-04-24,2023-04-30,John Miller,Corporate,United States,South,Georgia,Augusta,Technology,Machines,979.5,135.03,2,0.2
+US-2022-100140,2022-01-12,2022-01-13,Jessica Miller,Consumer,United States,East,New York,New York City,Technology,Machines,2790.22,697.6,7,0.0
+US-2022-100141,2024-08-28,2024-08-31,John Wilson,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Labels,176.05,58.09,7,0.2
+US-2022-100142,2023-12-10,2023-12-11,James Thomas,Consumer,United States,South,Florida,Tampa,Furniture,Chairs,2451.74,363.62,3,0.0
+US-2022-100143,2024-11-04,2024-11-09,Emily Rodriguez,Corporate,United States,South,North Carolina,Greensboro,Technology,Machines,5017.73,1236.67,10,0.0
+US-2022-100144,2023-08-30,2023-09-04,Melissa Johnson,Home Office,United States,South,Florida,Jacksonville,Office Supplies,Fasteners,49.93,12.71,2,0.0
+US-2022-100145,2023-06-30,2023-07-06,Jessica Miller,Corporate,United States,South,Tennessee,Nashville,Office Supplies,Appliances,1839.87,519.19,9,0.15
+US-2022-100146,2023-12-13,2023-12-15,Robert Jones,Consumer,United States,South,North Carolina,Raleigh,Office Supplies,Appliances,1497.53,356.75,8,0.25
+US-2022-100147,2024-06-15,2024-06-21,James Brown,Consumer,United States,East,New York,Rochester,Office Supplies,Paper,109.09,48.91,4,0.0
+US-2022-100148,2023-10-02,2023-10-05,Jennifer Martinez,Consumer,United States,South,North Carolina,Charlotte,Office Supplies,Storage,200.59,52.74,2,0.2
+US-2022-100149,2024-08-25,2024-08-28,Daniel Johnson,Home Office,United States,East,New Jersey,Trenton,Technology,Machines,2498.92,418.98,10,0.15
+US-2022-100150,2023-05-02,2023-05-05,Sarah Jones,Consumer,United States,East,Pennsylvania,Harrisburg,Technology,Accessories,50.01,12.46,1,0.15
+US-2022-100151,2022-09-29,2022-10-05,James Anderson,Home Office,United States,South,Florida,Jacksonville,Technology,Phones,1458.23,198.38,2,0.25
+US-2022-100152,2024-05-26,2024-05-27,Christopher Davis,Consumer,United States,East,New Jersey,Newark,Office Supplies,Paper,441.3,115.22,9,0.25
+US-2022-100153,2024-07-04,2024-07-11,William Miller,Corporate,United States,Central,Texas,Austin,Furniture,Chairs,444.14,52.83,1,0.1
+US-2022-100154,2024-03-12,2024-03-13,Ashley Miller,Consumer,United States,Central,Michigan,Grand Rapids,Furniture,Chairs,1174.6,50.75,4,0.2
+US-2022-100155,2024-09-13,2024-09-16,Amanda Wilson,Corporate,United States,West,California,San Francisco,Technology,Accessories,341.43,61.35,2,0.25
+US-2022-100156,2022-04-21,2022-04-25,Ashley Hernandez,Consumer,United States,East,New Jersey,Jersey City,Technology,Machines,273.79,42.67,1,0.15
+US-2022-100157,2024-03-10,2024-03-17,Amanda Anderson,Home Office,United States,Central,Wisconsin,Milwaukee,Furniture,Bookcases,1666.49,247.76,6,0.0
+US-2022-100158,2022-11-18,2022-11-19,Robert Jones,Corporate,United States,East,New Jersey,Jersey City,Office Supplies,Appliances,579.74,207.12,5,0.0
+US-2022-100159,2023-12-18,2023-12-19,Amanda Williams,Home Office,United States,East,Virginia,Virginia Beach,Office Supplies,Paper,563.77,141.61,9,0.15
+US-2022-100160,2022-02-01,2022-02-04,Christopher Thomas,Corporate,United States,South,Georgia,Savannah,Technology,Machines,5284.85,1301.27,7,0.0
+US-2022-100161,2024-10-31,2024-11-03,Christopher Thomas,Consumer,United States,Central,Illinois,Springfield,Furniture,Furnishings,720.78,116.09,8,0.0
+US-2022-100162,2024-08-19,2024-08-24,Melissa Lopez,Home Office,United States,South,Florida,Orlando,Technology,Accessories,127.98,14.34,1,0.15
+US-2022-100163,2024-06-13,2024-06-18,Sarah Johnson,Home Office,United States,East,Virginia,Norfolk,Technology,Accessories,98.16,12.17,5,0.2
+US-2022-100164,2023-12-31,2024-01-03,Robert Brown,Consumer,United States,West,Nevada,Henderson,Furniture,Tables,861.41,16.57,1,0.25
+US-2022-100165,2024-11-02,2024-11-04,Christopher Thomas,Consumer,United States,South,Georgia,Savannah,Furniture,Furnishings,705.85,118.03,8,0.0
+US-2022-100166,2022-01-25,2022-01-30,Daniel Thomas,Consumer,United States,East,New Jersey,Newark,Technology,Computers,2732.12,529.42,2,0.1
+US-2022-100167,2024-06-18,2024-06-24,Emily Hernandez,Home Office,United States,Central,Wisconsin,Madison,Furniture,Bookcases,250.16,17.8,2,0.0
+US-2022-100168,2023-11-29,2023-12-06,Robert Miller,Consumer,United States,Central,Wisconsin,Madison,Office Supplies,Binders,19.98,-11.88,1,0.0
+US-2022-100169,2023-05-25,2023-06-01,Michael Johnson,Home Office,United States,West,Arizona,Mesa,Technology,Accessories,1094.7,185.57,5,0.15
+US-2022-100170,2024-02-24,2024-02-28,Daniel Hernandez,Home Office,United States,Central,Wisconsin,Green Bay,Office Supplies,Fasteners,30.27,9.79,2,0.15
+US-2022-100171,2022-04-07,2022-04-10,Melissa Jones,Corporate,United States,West,Arizona,Mesa,Furniture,Tables,6462.73,967.05,7,0.0
+US-2022-100172,2024-07-02,2024-07-04,Jessica Jones,Corporate,United States,Central,Texas,San Antonio,Furniture,Bookcases,284.7,47.75,2,0.1
+US-2022-100173,2022-07-05,2022-07-11,Jennifer Hernandez,Consumer,United States,West,Oregon,Eugene,Furniture,Chairs,2855.81,224.74,5,0.15
+US-2022-100174,2024-08-18,2024-08-24,John Hernandez,Corporate,United States,East,New York,New York City,Technology,Machines,2452.09,355.03,10,0.2
+US-2022-100175,2024-02-25,2024-03-03,Melissa Thomas,Home Office,United States,East,New York,New York City,Technology,Phones,5502.37,1385.47,8,0.0
+US-2022-100176,2023-11-07,2023-11-11,James Wilson,Consumer,United States,West,Nevada,Reno,Office Supplies,Labels,128.76,47.2,6,0.0
+US-2022-100177,2023-06-15,2023-06-22,James Brown,Home Office,United States,East,New York,Rochester,Office Supplies,Paper,135.49,42.05,7,0.0
+US-2022-100178,2022-03-15,2022-03-19,William Hernandez,Consumer,United States,South,Tennessee,Nashville,Furniture,Furnishings,2585.53,194.54,9,0.15
+US-2022-100179,2023-05-14,2023-05-17,James Williams,Home Office,United States,Central,Illinois,Naperville,Office Supplies,Appliances,2721.06,826.46,8,0.1
+US-2022-100180,2022-09-09,2022-09-10,Emily Johnson,Home Office,United States,South,Georgia,Savannah,Furniture,Bookcases,351.42,14.73,1,0.15
+US-2022-100181,2022-12-22,2022-12-29,James Hernandez,Home Office,United States,South,Tennessee,Nashville,Technology,Machines,875.16,116.76,4,0.25
+US-2022-100182,2023-03-09,2023-03-11,William Miller,Corporate,United States,West,Arizona,Phoenix,Furniture,Tables,4686.72,227.96,7,0.2
+US-2022-100183,2023-02-15,2023-02-19,Robert Wilson,Corporate,United States,East,Massachusetts,Worcester,Furniture,Bookcases,2919.67,226.58,7,0.15
+US-2022-100184,2024-10-10,2024-10-15,William Garcia,Home Office,United States,South,Florida,Orlando,Technology,Phones,2343.97,589.72,3,0.0
+US-2022-100185,2024-03-06,2024-03-09,James Lopez,Consumer,United States,West,Arizona,Mesa,Office Supplies,Paper,233.86,52.19,8,0.15
+US-2022-100186,2022-10-17,2022-10-22,William Hernandez,Home Office,United States,East,Pennsylvania,Philadelphia,Technology,Computers,3243.87,481.88,6,0.2
+US-2022-100187,2024-10-21,2024-10-27,Christopher Jones,Corporate,United States,West,California,San Diego,Technology,Phones,1980.91,286.16,5,0.2
+US-2022-100188,2024-05-23,2024-05-25,Jessica Lopez,Corporate,United States,Central,Michigan,Lansing,Technology,Machines,265.27,19.81,1,0.2
+US-2022-100189,2024-09-14,2024-09-16,Michael Rodriguez,Home Office,United States,Central,Michigan,Lansing,Technology,Computers,6398.71,1581.57,5,0.0
+US-2022-100190,2022-11-18,2022-11-21,Daniel Smith,Home Office,United States,West,Oregon,Portland,Technology,Phones,527.57,112.2,3,0.15
+US-2022-100191,2022-01-24,2022-01-26,Amanda Martinez,Home Office,United States,East,Virginia,Virginia Beach,Technology,Machines,604.62,135.76,1,0.0
+US-2022-100192,2024-12-31,2025-01-01,Christopher Rodriguez,Home Office,United States,West,Washington,Seattle,Furniture,Tables,5066.49,746.76,10,0.0
+US-2022-100193,2024-09-13,2024-09-19,Ashley Anderson,Corporate,United States,West,Arizona,Tucson,Office Supplies,Fasteners,19.64,-14.61,2,0.25
+US-2022-100194,2024-02-01,2024-02-02,Robert Rodriguez,Home Office,United States,West,Washington,Spokane,Technology,Computers,12766.97,2535.88,10,0.1
+US-2022-100195,2023-07-17,2023-07-22,Michael Williams,Consumer,United States,West,California,Sacramento,Technology,Phones,446.35,38.37,1,0.25
+US-2022-100196,2023-07-16,2023-07-18,Sarah Lopez,Home Office,United States,Central,Illinois,Springfield,Furniture,Chairs,331.95,52.43,1,0.0
+US-2022-100197,2024-05-06,2024-05-11,Melissa Miller,Consumer,United States,Central,Wisconsin,Milwaukee,Furniture,Bookcases,972.09,144.33,2,0.0
+US-2022-100198,2024-08-22,2024-08-25,Christopher Garcia,Home Office,United States,East,New York,Albany,Technology,Phones,9856.84,2463.66,10,0.0
+US-2022-100199,2023-04-28,2023-04-30,Jennifer Davis,Corporate,United States,West,Nevada,Reno,Technology,Computers,5422.59,686.28,9,0.25
+US-2022-100200,2022-05-12,2022-05-18,Jessica Davis,Home Office,United States,South,Louisiana,Baton Rouge,Office Supplies,Binders,41.94,2.33,4,0.2
+US-2022-100201,2024-04-21,2024-04-25,Ashley Williams,Consumer,United States,East,New Jersey,Newark,Furniture,Chairs,2803.91,437.68,4,0.0
+US-2022-100202,2023-03-07,2023-03-14,Christopher Johnson,Home Office,United States,East,Massachusetts,Springfield,Office Supplies,Appliances,804.98,270.02,3,0.0
+US-2022-100203,2024-10-04,2024-10-09,John Johnson,Corporate,United States,South,Florida,Tampa,Office Supplies,Envelopes,64.94,19.16,2,0.0
+US-2022-100204,2023-02-09,2023-02-10,Michael Martinez,Corporate,United States,Central,Ohio,Cleveland,Technology,Machines,2114.24,333.82,6,0.2
+US-2022-100205,2023-07-31,2023-08-02,David Williams,Consumer,United States,South,Florida,Orlando,Office Supplies,Labels,30.76,2.65,7,0.15
+US-2022-100206,2022-03-04,2022-03-10,Emily Garcia,Corporate,United States,Central,Illinois,Chicago,Office Supplies,Binders,287.13,94.03,9,0.1
+US-2022-100207,2022-09-02,2022-09-06,William Hernandez,Corporate,United States,East,Virginia,Virginia Beach,Technology,Machines,2950.91,353.11,10,0.25
+US-2022-100208,2024-08-19,2024-08-24,Jennifer Martinez,Home Office,United States,South,Louisiana,New Orleans,Furniture,Furnishings,3154.42,465.67,8,0.0
+US-2022-100209,2024-10-24,2024-10-26,Daniel Lopez,Corporate,United States,South,Tennessee,Nashville,Office Supplies,Envelopes,148.46,22.25,10,0.25
+US-2022-100210,2022-11-13,2022-11-15,Christopher Johnson,Home Office,United States,Central,Texas,San Antonio,Technology,Computers,10096.41,1759.88,6,0.15
+US-2022-100211,2024-12-11,2024-12-13,James Garcia,Consumer,United States,Central,Illinois,Chicago,Office Supplies,Envelopes,222.16,69.78,10,0.0
+US-2022-100212,2022-05-21,2022-05-28,James Thomas,Consumer,United States,South,Tennessee,Knoxville,Furniture,Furnishings,1221.35,165.19,4,0.0
+US-2022-100213,2022-10-17,2022-10-20,Michael Johnson,Home Office,United States,South,Georgia,Savannah,Furniture,Furnishings,1899.43,286.9,5,0.0
+US-2022-100214,2024-02-12,2024-02-16,John Anderson,Consumer,United States,South,Florida,Tampa,Technology,Accessories,472.14,94.73,2,0.1
+US-2022-100215,2022-12-13,2022-12-15,Ashley Wilson,Consumer,United States,South,Tennessee,Memphis,Furniture,Tables,336.44,14.78,1,0.2
+US-2022-100216,2024-11-09,2024-11-14,Melissa Martinez,Consumer,United States,East,Virginia,Norfolk,Office Supplies,Paper,134.18,45.22,2,0.0
+US-2022-100217,2022-03-01,2022-03-02,William Miller,Corporate,United States,Central,Texas,Dallas,Furniture,Bookcases,2107.44,203.66,6,0.1
+US-2022-100218,2023-08-06,2023-08-09,Amanda Martinez,Home Office,United States,East,New York,Buffalo,Furniture,Tables,3148.75,455.75,7,0.0
+US-2022-100219,2024-02-27,2024-02-29,Emily Lopez,Consumer,United States,South,Georgia,Atlanta,Technology,Accessories,1697.28,353.63,8,0.1
+US-2022-100220,2022-03-09,2022-03-16,Daniel Williams,Home Office,United States,West,California,Sacramento,Office Supplies,Storage,69.4,33.41,4,0.0
+US-2022-100221,2023-06-08,2023-06-13,Christopher Williams,Home Office,United States,West,Arizona,Phoenix,Technology,Machines,736.73,175.85,1,0.0
+US-2022-100222,2024-10-17,2024-10-18,David Davis,Consumer,United States,West,California,San Diego,Technology,Phones,640.22,133.02,1,0.1
+US-2022-100223,2022-03-29,2022-04-02,Michael Smith,Consumer,United States,Central,Illinois,Springfield,Technology,Phones,3062.71,383.49,9,0.25
+US-2022-100224,2022-01-20,2022-01-21,Amanda Miller,Home Office,United States,West,Nevada,Henderson,Office Supplies,Art,139.0,36.08,9,0.0
+US-2022-100225,2023-07-20,2023-07-26,John Anderson,Consumer,United States,West,Washington,Tacoma,Furniture,Tables,2844.17,445.43,5,0.0
+US-2022-100226,2022-04-05,2022-04-06,Michael Davis,Consumer,United States,Central,Illinois,Springfield,Office Supplies,Fasteners,37.33,27.06,4,0.0
+US-2022-100227,2022-06-02,2022-06-04,Jennifer Williams,Consumer,United States,East,New Jersey,Trenton,Technology,Phones,3302.02,396.79,4,0.25
+US-2022-100228,2023-09-08,2023-09-09,Christopher Lopez,Home Office,United States,Central,Wisconsin,Madison,Office Supplies,Binders,14.48,20.03,1,0.0
+US-2022-100229,2024-03-15,2024-03-17,John Jones,Corporate,United States,South,North Carolina,Raleigh,Technology,Machines,1730.88,445.48,3,0.0
+US-2022-100230,2024-02-24,2024-03-01,Jennifer Garcia,Consumer,United States,South,Georgia,Augusta,Furniture,Chairs,6786.43,998.63,8,0.0
+US-2022-100231,2023-09-27,2023-09-30,Melissa Williams,Corporate,United States,South,Georgia,Savannah,Technology,Machines,1644.84,391.56,3,0.0
+US-2022-100232,2022-12-31,2023-01-02,Jennifer Miller,Home Office,United States,East,Massachusetts,Springfield,Office Supplies,Binders,38.19,29.39,3,0.2
+US-2022-100233,2024-11-13,2024-11-14,Jessica Brown,Consumer,United States,Central,Michigan,Grand Rapids,Technology,Phones,2037.41,343.69,5,0.15
+US-2022-100234,2024-01-15,2024-01-18,Christopher Miller,Corporate,United States,East,New York,New York City,Furniture,Furnishings,2225.06,353.18,6,0.0
+US-2022-100235,2024-11-20,2024-11-24,Daniel Miller,Consumer,United States,West,Arizona,Mesa,Office Supplies,Fasteners,47.52,7.99,3,0.25
+US-2022-100236,2024-09-02,2024-09-05,James Jones,Consumer,United States,South,Georgia,Atlanta,Furniture,Bookcases,2947.67,451.45,10,0.0
+US-2022-100237,2024-07-10,2024-07-16,Jessica Martinez,Corporate,United States,South,Florida,Orlando,Furniture,Bookcases,968.55,78.43,6,0.15
+US-2022-100238,2023-01-02,2023-01-09,John Brown,Consumer,United States,West,Arizona,Mesa,Furniture,Tables,2405.91,371.71,8,0.0
+US-2022-100239,2024-12-01,2024-12-07,Christopher Martinez,Consumer,United States,West,Oregon,Portland,Office Supplies,Paper,90.22,42.8,4,0.0
+US-2022-100240,2022-01-22,2022-01-29,Emily Wilson,Home Office,United States,West,Arizona,Mesa,Office Supplies,Storage,272.55,80.17,10,0.2
+US-2022-100241,2022-08-12,2022-08-14,Ashley Williams,Consumer,United States,East,New York,Rochester,Technology,Accessories,535.1,95.07,6,0.2
+US-2022-100242,2022-11-29,2022-12-04,Amanda Wilson,Corporate,United States,East,Virginia,Richmond,Office Supplies,Fasteners,104.07,27.07,7,0.25
+US-2022-100243,2023-12-18,2023-12-21,Melissa Williams,Corporate,United States,South,Louisiana,Baton Rouge,Technology,Computers,6506.95,1311.12,4,0.1
+US-2022-100244,2023-10-16,2023-10-17,Christopher Anderson,Home Office,United States,Central,Michigan,Grand Rapids,Office Supplies,Paper,779.52,259.42,10,0.0
+US-2022-100245,2023-08-28,2023-09-04,William Lopez,Consumer,United States,East,Pennsylvania,Harrisburg,Furniture,Furnishings,1780.61,277.54,7,0.0
+US-2022-100246,2024-06-09,2024-06-16,Christopher Thomas,Home Office,United States,West,Nevada,Henderson,Office Supplies,Storage,1406.03,492.17,10,0.0
+US-2022-100247,2022-01-23,2022-01-28,Melissa Hernandez,Corporate,United States,East,New York,Buffalo,Office Supplies,Storage,183.63,71.84,1,0.0
+US-2022-100248,2022-06-17,2022-06-20,Jessica Thomas,Home Office,United States,West,Oregon,Portland,Furniture,Chairs,5768.07,419.44,8,0.15
+US-2022-100249,2022-12-16,2022-12-19,James Anderson,Consumer,United States,Central,Michigan,Detroit,Furniture,Tables,2715.99,200.45,3,0.15
+US-2022-100250,2023-01-27,2023-01-30,Jessica Anderson,Corporate,United States,West,Oregon,Portland,Office Supplies,Storage,645.7,242.91,6,0.0
+US-2022-100251,2023-05-10,2023-05-16,Ashley Brown,Home Office,United States,West,California,San Diego,Office Supplies,Storage,691.33,135.55,5,0.25
+US-2022-100252,2024-11-22,2024-11-25,Michael Davis,Corporate,United States,South,Louisiana,Shreveport,Furniture,Tables,1669.95,124.61,3,0.15
+US-2022-100253,2023-09-15,2023-09-22,Christopher Thomas,Corporate,United States,Central,Illinois,Springfield,Technology,Machines,1803.62,332.79,10,0.15
+US-2022-100254,2023-08-25,2023-08-26,Jessica Martinez,Home Office,United States,South,Tennessee,Knoxville,Technology,Phones,3777.97,929.31,8,0.0
+US-2022-100255,2024-10-12,2024-10-17,Amanda Williams,Corporate,United States,East,Pennsylvania,Philadelphia,Furniture,Tables,6661.7,163.73,8,0.25
+US-2022-100256,2024-10-02,2024-10-08,John Martinez,Consumer,United States,West,Arizona,Tucson,Office Supplies,Paper,241.03,55.1,8,0.2
+US-2022-100257,2023-02-03,2023-02-09,Jessica Rodriguez,Consumer,United States,West,Washington,Seattle,Technology,Computers,7341.63,921.38,8,0.25
+US-2022-100258,2024-08-16,2024-08-19,William Miller,Consumer,United States,South,Florida,Orlando,Technology,Phones,8827.81,1753.02,9,0.1
+US-2022-100259,2024-12-27,2024-12-29,Amanda Thomas,Corporate,United States,Central,Ohio,Cleveland,Technology,Machines,813.43,90.91,2,0.25
+US-2022-100260,2022-05-12,2022-05-16,Melissa Williams,Consumer,United States,Central,Wisconsin,Green Bay,Furniture,Bookcases,257.0,54.93,1,0.0
+US-2022-100261,2023-12-17,2023-12-18,James Martinez,Corporate,United States,South,North Carolina,Raleigh,Office Supplies,Binders,94.98,36.16,5,0.1
+US-2022-100262,2023-11-16,2023-11-23,Emily Smith,Home Office,United States,South,Georgia,Augusta,Office Supplies,Storage,938.61,223.6,9,0.25
+US-2022-100263,2024-10-30,2024-11-05,Emily Rodriguez,Consumer,United States,West,Washington,Seattle,Technology,Phones,7301.23,1826.27,10,0.0
+US-2022-100264,2022-09-11,2022-09-13,Ashley Rodriguez,Home Office,United States,West,Nevada,Henderson,Office Supplies,Binders,160.2,48.27,8,0.2
+US-2022-100265,2023-04-22,2023-04-24,David Jones,Consumer,United States,Central,Ohio,Cincinnati,Furniture,Furnishings,930.61,41.88,6,0.25
+US-2022-100266,2024-09-21,2024-09-23,Michael Anderson,Corporate,United States,Central,Ohio,Cleveland,Office Supplies,Paper,29.24,6.18,1,0.25
+US-2022-100267,2024-09-08,2024-09-12,Jennifer Johnson,Corporate,United States,Central,Texas,Dallas,Furniture,Bookcases,2461.95,387.39,7,0.0
+US-2022-100268,2022-11-14,2022-11-16,Daniel Davis,Corporate,United States,Central,Wisconsin,Madison,Furniture,Chairs,2178.56,342.59,7,0.0
+US-2022-100269,2024-07-10,2024-07-15,John Smith,Consumer,United States,East,Virginia,Virginia Beach,Office Supplies,Storage,190.07,41.05,2,0.15
+US-2022-100270,2023-08-04,2023-08-08,Sarah Jones,Consumer,United States,South,Florida,Orlando,Technology,Machines,1796.18,345.18,5,0.1
+US-2022-100271,2024-06-27,2024-06-30,Emily Brown,Consumer,United States,West,Oregon,Salem,Technology,Machines,877.61,158.69,2,0.1
+US-2022-100272,2023-06-21,2023-06-24,Emily Garcia,Consumer,United States,East,New Jersey,Newark,Technology,Phones,4460.25,1106.64,4,0.0
+US-2022-100273,2022-04-30,2022-05-04,Jessica Hernandez,Consumer,United States,East,Pennsylvania,Philadelphia,Furniture,Bookcases,2898.15,450.81,6,0.0
+US-2022-100274,2023-10-20,2023-10-25,Robert Garcia,Home Office,United States,Central,Ohio,Cleveland,Office Supplies,Paper,299.89,96.85,5,0.1
+US-2022-100275,2023-02-03,2023-02-09,Amanda Martinez,Consumer,United States,South,North Carolina,Charlotte,Furniture,Furnishings,2751.93,197.19,10,0.15
+US-2022-100276,2024-07-15,2024-07-18,Amanda Martinez,Home Office,United States,Central,Illinois,Springfield,Furniture,Tables,3324.99,514.01,3,0.0
+US-2022-100277,2022-03-19,2022-03-21,James Williams,Corporate,United States,Central,Wisconsin,Milwaukee,Furniture,Bookcases,1847.9,174.66,5,0.1
+US-2022-100278,2024-10-28,2024-11-02,Christopher Martinez,Consumer,United States,South,North Carolina,Raleigh,Office Supplies,Art,832.12,273.77,10,0.0
+US-2022-100279,2023-02-17,2023-02-19,Melissa Wilson,Corporate,United States,South,North Carolina,Greensboro,Office Supplies,Art,203.28,60.49,4,0.0
+US-2022-100280,2022-10-24,2022-10-31,John Anderson,Corporate,United States,East,Pennsylvania,Pittsburgh,Furniture,Tables,4961.31,733.71,5,0.0
+US-2022-100281,2024-03-18,2024-03-19,Amanda Williams,Corporate,United States,West,Nevada,Reno,Office Supplies,Paper,320.74,117.3,8,0.0
+US-2022-100282,2022-02-19,2022-02-20,David Martinez,Corporate,United States,South,Louisiana,Shreveport,Furniture,Tables,6493.67,342.86,7,0.2
+US-2022-100283,2024-02-10,2024-02-12,Jessica Miller,Consumer,United States,South,Georgia,Atlanta,Office Supplies,Art,22.55,9.05,2,0.0
+US-2022-100284,2022-11-18,2022-11-23,Jennifer Smith,Corporate,United States,South,Georgia,Savannah,Office Supplies,Envelopes,33.05,13.07,2,0.25
+US-2022-100285,2023-09-26,2023-09-28,James Martinez,Corporate,United States,Central,Illinois,Springfield,Furniture,Bookcases,811.42,61.75,2,0.1
+US-2022-100286,2024-07-21,2024-07-27,Daniel Wilson,Consumer,United States,East,Massachusetts,Worcester,Office Supplies,Paper,633.12,182.83,9,0.1
+US-2022-100287,2023-01-27,2023-02-01,Ashley Garcia,Corporate,United States,South,Tennessee,Nashville,Furniture,Bookcases,770.09,117.68,2,0.0
+US-2022-100288,2022-01-21,2022-01-28,William Brown,Home Office,United States,East,New York,Rochester,Furniture,Bookcases,2587.84,47.96,9,0.25
+US-2022-100289,2024-05-16,2024-05-19,Robert Johnson,Home Office,United States,East,Pennsylvania,Pittsburgh,Furniture,Bookcases,162.78,15.56,1,0.0
+US-2022-100290,2023-02-27,2023-03-06,Christopher Rodriguez,Corporate,United States,South,Florida,Jacksonville,Office Supplies,Fasteners,83.65,24.45,7,0.1
+US-2022-100291,2024-10-21,2024-10-27,James Anderson,Consumer,United States,South,Georgia,Augusta,Office Supplies,Art,116.9,47.22,8,0.0
+US-2022-100292,2023-05-30,2023-06-03,Jessica Martinez,Corporate,United States,East,Virginia,Richmond,Technology,Machines,4114.57,808.34,8,0.1
+US-2022-100293,2024-12-31,2025-01-06,Robert Wilson,Home Office,United States,South,Georgia,Augusta,Office Supplies,Binders,272.39,84.84,6,0.0
+US-2022-100294,2022-09-19,2022-09-23,Robert Brown,Home Office,United States,South,Georgia,Savannah,Furniture,Furnishings,926.51,149.54,6,0.0
+US-2022-100295,2022-06-06,2022-06-09,Christopher Brown,Consumer,United States,South,North Carolina,Raleigh,Office Supplies,Binders,199.34,85.18,6,0.0
+US-2022-100296,2024-12-13,2024-12-20,Sarah Jones,Home Office,United States,South,North Carolina,Charlotte,Office Supplies,Binders,195.38,86.4,4,0.0
+US-2022-100297,2022-04-13,2022-04-20,Ashley Lopez,Corporate,United States,Central,Ohio,Cincinnati,Furniture,Tables,4027.45,622.14,5,0.0
+US-2022-100298,2024-03-21,2024-03-23,Jessica Thomas,Corporate,United States,East,New York,New York City,Office Supplies,Appliances,3149.47,1099.91,8,0.0
+US-2022-100299,2023-03-03,2023-03-07,Daniel Rodriguez,Home Office,United States,Central,Texas,San Antonio,Technology,Computers,4647.85,1179.52,8,0.0
+US-2022-100300,2023-11-25,2023-12-02,Sarah Garcia,Home Office,United States,South,North Carolina,Raleigh,Furniture,Bookcases,2860.59,80.01,9,0.25
+US-2022-100301,2024-09-24,2024-09-26,Jessica Lopez,Consumer,United States,East,Virginia,Richmond,Office Supplies,Fasteners,67.56,26.88,4,0.1
+US-2022-100302,2022-05-15,2022-05-22,Robert Jones,Consumer,United States,South,Florida,Jacksonville,Office Supplies,Appliances,556.61,166.31,10,0.15
+US-2022-100303,2024-05-13,2024-05-18,Daniel Garcia,Home Office,United States,Central,Texas,Dallas,Office Supplies,Storage,445.44,123.79,8,0.2
+US-2022-100304,2022-01-19,2022-01-26,Christopher Williams,Consumer,United States,Central,Illinois,Naperville,Furniture,Bookcases,752.75,126.28,3,0.0
+US-2022-100305,2023-01-26,2023-02-01,John Jones,Corporate,United States,Central,Ohio,Cincinnati,Furniture,Furnishings,541.33,53.46,4,0.15
+US-2022-100306,2022-06-18,2022-06-21,Jessica Hernandez,Corporate,United States,Central,Ohio,Cleveland,Office Supplies,Appliances,939.07,335.35,4,0.0
+US-2022-100307,2024-08-01,2024-08-02,Robert Hernandez,Corporate,United States,Central,Texas,Houston,Furniture,Chairs,2627.16,55.34,6,0.25
+US-2022-100308,2024-08-24,2024-08-30,Jennifer Lopez,Corporate,United States,East,Massachusetts,Worcester,Office Supplies,Envelopes,157.0,45.43,3,0.0
+US-2022-100309,2023-10-06,2023-10-12,Sarah Jones,Home Office,United States,South,Tennessee,Memphis,Technology,Accessories,886.06,127.13,5,0.25
+US-2022-100310,2022-10-17,2022-10-19,Sarah Garcia,Consumer,United States,Central,Michigan,Grand Rapids,Technology,Machines,7138.12,1770.68,10,0.0
+US-2022-100311,2023-07-12,2023-07-17,Jessica Anderson,Home Office,United States,Central,Texas,Houston,Office Supplies,Envelopes,176.98,60.9,8,0.1
+US-2022-100312,2022-08-25,2022-08-28,Amanda Lopez,Corporate,United States,West,Washington,Spokane,Office Supplies,Envelopes,169.3,65.06,3,0.0
+US-2022-100313,2024-11-07,2024-11-12,Amanda Jones,Home Office,United States,East,New York,New York City,Office Supplies,Envelopes,140.56,47.63,9,0.25
+US-2022-100314,2022-02-23,2022-02-28,Emily Brown,Home Office,United States,Central,Ohio,Cincinnati,Office Supplies,Paper,57.0,12.66,2,0.2
+US-2022-100315,2023-03-08,2023-03-15,Robert Martinez,Home Office,United States,South,Louisiana,Baton Rouge,Office Supplies,Envelopes,41.96,20.78,1,0.0
+US-2022-100316,2024-12-12,2024-12-13,Amanda Davis,Corporate,United States,South,Louisiana,New Orleans,Office Supplies,Labels,97.31,18.24,5,0.2
+US-2022-100317,2024-09-13,2024-09-14,Michael Lopez,Home Office,United States,South,Florida,Jacksonville,Furniture,Chairs,3351.07,78.5,8,0.25
+US-2022-100318,2022-09-24,2022-10-01,James Jones,Corporate,United States,East,New York,Rochester,Office Supplies,Paper,11.57,-7.88,1,0.25
+US-2022-100319,2023-02-03,2023-02-09,Melissa Rodriguez,Home Office,United States,Central,Michigan,Detroit,Technology,Machines,147.42,1.98,1,0.25
+US-2022-100320,2022-05-07,2022-05-09,Jessica Rodriguez,Corporate,United States,South,Georgia,Savannah,Technology,Phones,4983.87,605.75,6,0.25
+US-2022-100321,2023-06-22,2023-06-28,Christopher Hernandez,Home Office,United States,South,Florida,Miami,Furniture,Tables,3952.44,376.08,8,0.1
+US-2022-100322,2023-01-01,2023-01-02,Emily Smith,Home Office,United States,South,Florida,Tampa,Technology,Phones,2081.39,251.56,8,0.25
+US-2022-100323,2024-09-03,2024-09-08,Daniel Brown,Corporate,United States,South,Georgia,Atlanta,Technology,Phones,4540.52,1119.79,6,0.0
+US-2022-100324,2023-07-16,2023-07-17,Robert Martinez,Home Office,United States,South,Georgia,Augusta,Office Supplies,Binders,248.72,102.12,8,0.0
+US-2022-100325,2022-03-13,2022-03-18,Michael Garcia,Home Office,United States,West,Arizona,Phoenix,Office Supplies,Envelopes,313.18,90.15,6,0.0
+US-2022-100326,2023-12-25,2023-12-31,Michael Anderson,Home Office,United States,South,North Carolina,Raleigh,Furniture,Tables,2634.51,129.08,4,0.2
+US-2022-100327,2023-12-16,2023-12-22,Robert Smith,Consumer,United States,South,Florida,Miami,Office Supplies,Labels,92.7,17.46,3,0.0
+US-2022-100328,2023-04-10,2023-04-17,Daniel Wilson,Consumer,United States,Central,Wisconsin,Madison,Furniture,Furnishings,1229.45,175.63,7,0.0
+US-2022-100329,2022-05-02,2022-05-05,John Johnson,Corporate,United States,Central,Texas,Houston,Office Supplies,Labels,20.02,3.17,1,0.1
+US-2022-100330,2023-06-26,2023-06-28,Christopher Anderson,Home Office,United States,West,Oregon,Portland,Furniture,Furnishings,97.62,22.61,1,0.0
+US-2022-100331,2023-09-07,2023-09-12,Christopher Anderson,Consumer,United States,South,Florida,Orlando,Technology,Machines,1988.62,268.47,6,0.25
+US-2022-100332,2023-11-27,2023-11-30,James Jones,Corporate,United States,South,Tennessee,Nashville,Technology,Machines,7636.33,1921.58,10,0.0
+US-2022-100333,2023-07-08,2023-07-12,John Miller,Corporate,United States,Central,Michigan,Lansing,Technology,Machines,1747.93,337.91,6,0.1
+US-2022-100334,2023-01-14,2023-01-16,William Rodriguez,Consumer,United States,South,Louisiana,Baton Rouge,Technology,Machines,626.11,148.32,1,0.0
+US-2022-100335,2022-06-18,2022-06-22,David Brown,Corporate,United States,South,Tennessee,Nashville,Office Supplies,Labels,72.72,22.31,5,0.25
+US-2022-100336,2023-07-11,2023-07-15,Robert Smith,Home Office,United States,East,Massachusetts,Worcester,Technology,Machines,1483.59,373.64,9,0.0
+US-2022-100337,2022-07-17,2022-07-19,James Rodriguez,Corporate,United States,Central,Illinois,Springfield,Technology,Phones,1117.05,281.2,4,0.0
+US-2022-100338,2022-03-09,2022-03-10,John Johnson,Consumer,United States,East,Massachusetts,Springfield,Technology,Machines,2324.71,598.46,4,0.0
+US-2022-100339,2022-03-28,2022-04-04,Michael Williams,Home Office,United States,Central,Wisconsin,Milwaukee,Technology,Computers,13110.69,3265.31,8,0.0
+US-2022-100340,2022-07-24,2022-07-26,Amanda Jones,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Labels,75.52,28.31,7,0.1
+US-2022-100341,2023-01-11,2023-01-18,William Garcia,Consumer,United States,West,Oregon,Eugene,Office Supplies,Fasteners,126.98,34.94,6,0.15
+US-2022-100342,2023-09-04,2023-09-08,Melissa Miller,Corporate,United States,Central,Ohio,Cleveland,Furniture,Chairs,640.43,106.32,6,0.0
+US-2022-100343,2024-06-17,2024-06-22,Amanda Williams,Home Office,United States,West,Nevada,Reno,Furniture,Bookcases,2878.75,161.75,8,0.2
+US-2022-100344,2022-08-09,2022-08-13,Robert Rodriguez,Corporate,United States,Central,Michigan,Detroit,Furniture,Furnishings,2912.06,453.57,10,0.0
+US-2022-100345,2023-03-03,2023-03-07,William Smith,Consumer,United States,South,Louisiana,Shreveport,Furniture,Tables,1659.25,84.28,6,0.2
+US-2022-100346,2023-07-26,2023-07-31,James Williams,Home Office,United States,West,Arizona,Mesa,Office Supplies,Appliances,2585.92,895.67,9,0.0
+US-2022-100347,2022-05-30,2022-06-06,Ashley Thomas,Consumer,United States,East,Pennsylvania,Pittsburgh,Technology,Computers,8309.39,1046.98,6,0.25
+US-2022-100348,2022-08-21,2022-08-22,Daniel Jones,Home Office,United States,East,New York,Buffalo,Technology,Computers,1607.29,246.09,5,0.2
+US-2022-100349,2022-06-23,2022-06-25,William Miller,Home Office,United States,West,Arizona,Mesa,Furniture,Tables,1688.13,151.7,6,0.1
+US-2022-100350,2023-02-05,2023-02-12,Jessica Smith,Consumer,United States,South,Georgia,Savannah,Office Supplies,Art,351.6,121.21,9,0.0
+US-2022-100351,2024-07-16,2024-07-22,Christopher Wilson,Home Office,United States,West,Arizona,Tucson,Technology,Computers,3787.1,563.15,4,0.2
+US-2022-100352,2022-02-05,2022-02-09,Emily Martinez,Consumer,United States,South,Florida,Orlando,Office Supplies,Appliances,1669.34,430.88,8,0.2
+US-2022-100353,2024-11-29,2024-11-30,David Brown,Home Office,United States,South,Georgia,Augusta,Technology,Phones,516.05,77.02,1,0.25
+US-2022-100354,2022-04-16,2022-04-17,Ashley Brown,Consumer,United States,West,Nevada,Henderson,Furniture,Tables,1328.59,51.34,2,0.2
+US-2022-100355,2024-02-26,2024-02-29,Ashley Williams,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Paper,360.7,100.51,9,0.2
+US-2022-100356,2023-07-11,2023-07-14,David Williams,Corporate,United States,South,Florida,Jacksonville,Technology,Computers,14522.23,2173.94,8,0.2
+US-2022-100357,2024-02-26,2024-03-02,John Brown,Home Office,United States,West,California,San Francisco,Furniture,Bookcases,1518.92,171.57,4,0.1
+US-2022-100358,2024-11-02,2024-11-06,Daniel Brown,Corporate,United States,East,Massachusetts,Boston,Office Supplies,Labels,153.95,22.43,9,0.15
+US-2022-100359,2024-07-06,2024-07-07,William Brown,Home Office,United States,Central,Wisconsin,Milwaukee,Office Supplies,Binders,91.66,49.34,5,0.0
+US-2022-100360,2022-12-11,2022-12-17,Christopher Martinez,Home Office,United States,East,Massachusetts,Springfield,Technology,Phones,3170.2,779.74,7,0.0
+US-2022-100361,2023-11-13,2023-11-17,Jessica Lopez,Consumer,United States,East,Pennsylvania,Philadelphia,Office Supplies,Art,69.82,42.58,1,0.0
+US-2022-100362,2023-08-20,2023-08-25,Emily Thomas,Home Office,United States,East,New Jersey,Newark,Office Supplies,Art,80.52,21.75,3,0.1
+US-2022-100363,2024-06-18,2024-06-20,Melissa Brown,Home Office,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Storage,589.88,154.18,6,0.2
+US-2022-100364,2022-02-09,2022-02-11,Amanda Lopez,Consumer,United States,Central,Ohio,Columbus,Office Supplies,Art,13.86,12.71,1,0.1
+US-2022-100365,2023-03-27,2023-03-28,Melissa Martinez,Home Office,United States,East,Virginia,Norfolk,Office Supplies,Storage,345.66,134.55,7,0.0
+US-2022-100366,2024-12-09,2024-12-15,William Wilson,Corporate,United States,East,Virginia,Richmond,Furniture,Bookcases,1413.03,27.9,7,0.25
+US-2022-100367,2022-05-15,2022-05-17,Christopher Johnson,Home Office,United States,West,Washington,Seattle,Technology,Phones,1807.23,438.65,3,0.0
+US-2022-100368,2022-07-25,2022-08-01,Jennifer Thomas,Home Office,United States,South,Tennessee,Memphis,Furniture,Bookcases,273.87,-1.05,2,0.25
+US-2022-100369,2024-03-28,2024-04-02,Jessica Williams,Home Office,United States,South,Georgia,Atlanta,Technology,Phones,4270.49,766.74,10,0.15
+US-2022-100370,2023-10-22,2023-10-23,Sarah Martinez,Corporate,United States,South,Louisiana,Shreveport,Office Supplies,Envelopes,188.3,40.08,8,0.25
+US-2022-100371,2024-10-06,2024-10-08,Emily Martinez,Consumer,United States,Central,Illinois,Chicago,Technology,Accessories,1683.16,425.14,9,0.0
+US-2022-100372,2023-01-14,2023-01-20,Daniel Brown,Corporate,United States,West,Arizona,Phoenix,Furniture,Tables,2131.07,333.82,10,0.0
+US-2022-100373,2024-01-02,2024-01-04,Jessica Hernandez,Corporate,United States,Central,Michigan,Detroit,Furniture,Chairs,448.46,35.59,4,0.2
+US-2022-100374,2024-12-21,2024-12-26,Ashley Johnson,Consumer,United States,South,Louisiana,New Orleans,Furniture,Tables,1597.76,74.59,2,0.2
+US-2022-100375,2022-02-25,2022-03-02,Amanda Lopez,Corporate,United States,West,Arizona,Mesa,Technology,Machines,1362.69,338.48,9,0.0
+US-2022-100376,2023-11-06,2023-11-10,Daniel Rodriguez,Consumer,United States,South,Louisiana,Shreveport,Technology,Machines,1791.0,348.74,6,0.1
+US-2022-100377,2024-05-18,2024-05-22,William Miller,Consumer,United States,West,Washington,Seattle,Technology,Phones,4358.04,1096.3,9,0.0
+US-2022-100378,2024-04-23,2024-04-26,William Anderson,Home Office,United States,South,Georgia,Savannah,Furniture,Furnishings,981.64,14.34,9,0.25
+US-2022-100379,2023-09-06,2023-09-12,Melissa Lopez,Consumer,United States,Central,Illinois,Chicago,Technology,Machines,2799.92,563.54,6,0.1
+US-2022-100380,2024-06-03,2024-06-10,Ashley Thomas,Consumer,United States,Central,Texas,San Antonio,Office Supplies,Binders,123.91,49.46,3,0.0
+US-2022-100381,2024-05-06,2024-05-11,Jessica Miller,Consumer,United States,East,Pennsylvania,Harrisburg,Furniture,Furnishings,1551.88,170.07,7,0.1
+US-2022-100382,2024-06-25,2024-06-28,David Lopez,Consumer,United States,South,Georgia,Atlanta,Office Supplies,Appliances,2555.07,909.46,10,0.0
+US-2022-100383,2023-03-24,2023-03-30,John Davis,Home Office,United States,East,New York,Rochester,Furniture,Furnishings,1856.32,65.62,7,0.25
+US-2022-100384,2022-03-11,2022-03-13,David Garcia,Corporate,United States,West,Arizona,Phoenix,Furniture,Tables,2256.8,60.5,7,0.25
+US-2022-100385,2022-11-12,2022-11-17,Sarah Martinez,Corporate,United States,Central,Michigan,Detroit,Technology,Machines,6864.88,1730.6,10,0.0
+US-2022-100386,2024-09-30,2024-10-07,Robert Miller,Corporate,United States,East,New York,Albany,Technology,Machines,760.94,192.94,1,0.0
+US-2022-100387,2022-01-22,2022-01-23,William Hernandez,Home Office,United States,East,Virginia,Richmond,Technology,Machines,919.79,237.48,2,0.0
+US-2022-100388,2023-11-10,2023-11-13,John Garcia,Consumer,United States,East,New York,Buffalo,Furniture,Bookcases,793.51,138.47,7,0.0
+US-2022-100389,2023-02-15,2023-02-16,Daniel Williams,Home Office,United States,South,Georgia,Atlanta,Technology,Phones,8360.67,2100.6,8,0.0
+US-2022-100390,2023-02-13,2023-02-15,Jessica Johnson,Consumer,United States,Central,Illinois,Naperville,Furniture,Furnishings,1120.08,31.98,7,0.25
+US-2022-100391,2024-06-11,2024-06-18,David Jones,Home Office,United States,East,Virginia,Richmond,Office Supplies,Art,196.4,62.78,10,0.0
+US-2022-100392,2022-10-23,2022-10-26,Jennifer Hernandez,Consumer,United States,East,Pennsylvania,Philadelphia,Office Supplies,Storage,915.27,314.38,5,0.0
+US-2022-100393,2022-08-11,2022-08-12,Sarah Lopez,Corporate,United States,South,Tennessee,Memphis,Furniture,Tables,1596.89,77.33,3,0.2
+US-2022-100394,2024-06-16,2024-06-23,Ashley Garcia,Consumer,United States,West,Nevada,Las Vegas,Technology,Phones,1036.69,169.25,2,0.15
+US-2022-100395,2023-02-14,2023-02-16,James Hernandez,Consumer,United States,East,New Jersey,Newark,Office Supplies,Fasteners,116.58,56.13,10,0.0
+US-2022-100396,2023-06-06,2023-06-11,Robert Thomas,Corporate,United States,South,Florida,Orlando,Technology,Phones,8357.04,2071.17,7,0.0
+US-2022-100397,2023-01-06,2023-01-10,John Thomas,Home Office,United States,Central,Michigan,Grand Rapids,Office Supplies,Envelopes,136.91,32.69,10,0.0
+US-2022-100398,2024-05-30,2024-05-31,Robert Brown,Corporate,United States,Central,Michigan,Grand Rapids,Furniture,Furnishings,2267.09,170.86,10,0.15
+US-2022-100399,2024-02-15,2024-02-16,Ashley Miller,Corporate,United States,South,Florida,Tampa,Technology,Phones,3046.08,458.9,8,0.2
+US-2023-100400,2023-03-14,2023-03-15,Sarah Garcia,Consumer,United States,West,Washington,Seattle,Furniture,Chairs,5426.44,268.38,9,0.2
+US-2023-100401,2024-09-23,2024-09-27,John Garcia,Consumer,United States,South,Georgia,Savannah,Technology,Phones,1953.57,331.9,2,0.15
+US-2023-100402,2022-08-14,2022-08-15,John Miller,Consumer,United States,West,California,San Francisco,Technology,Machines,2409.07,291.45,7,0.25
+US-2023-100403,2023-04-15,2023-04-18,Jessica Thomas,Consumer,United States,East,Massachusetts,Boston,Technology,Accessories,695.7,84.52,5,0.2
+US-2023-100404,2023-10-13,2023-10-20,David Johnson,Corporate,United States,West,Oregon,Portland,Office Supplies,Paper,33.9,23.51,3,0.0
+US-2023-100405,2023-11-17,2023-11-20,Ashley Hernandez,Consumer,United States,Central,Illinois,Springfield,Furniture,Tables,7088.01,356.9,8,0.2
+US-2023-100406,2023-08-22,2023-08-26,Daniel Williams,Consumer,United States,West,Arizona,Phoenix,Technology,Accessories,2238.76,558.59,8,0.0
+US-2023-100407,2023-12-28,2023-12-31,John Martinez,Home Office,United States,South,North Carolina,Charlotte,Technology,Accessories,607.31,101.9,4,0.2
+US-2023-100408,2022-04-27,2022-05-01,Daniel Johnson,Corporate,United States,East,Pennsylvania,Harrisburg,Office Supplies,Fasteners,75.36,32.64,9,0.1
+US-2023-100409,2023-04-02,2023-04-07,Christopher Jones,Consumer,United States,Central,Michigan,Detroit,Office Supplies,Storage,151.78,28.25,1,0.1
+US-2023-100410,2023-08-10,2023-08-15,Sarah Hernandez,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Paper,514.58,151.34,9,0.1
+US-2023-100411,2024-06-22,2024-06-27,Emily Martinez,Consumer,United States,West,Oregon,Portland,Furniture,Tables,274.94,-6.25,1,0.25
+US-2023-100412,2023-07-13,2023-07-20,Michael Hernandez,Home Office,United States,West,Nevada,Las Vegas,Technology,Accessories,194.91,9.37,2,0.2
+US-2023-100413,2023-03-22,2023-03-25,John Williams,Corporate,United States,South,Louisiana,Shreveport,Furniture,Furnishings,2501.29,182.12,8,0.15
+US-2023-100414,2024-02-19,2024-02-21,David Williams,Home Office,United States,West,Washington,Seattle,Furniture,Bookcases,1255.34,184.35,7,0.0
+US-2023-100415,2024-06-22,2024-06-29,James Garcia,Corporate,United States,South,Georgia,Savannah,Technology,Phones,3198.51,567.92,8,0.15
+US-2023-100416,2024-10-01,2024-10-02,John Wilson,Home Office,United States,South,Georgia,Augusta,Office Supplies,Labels,107.9,42.03,9,0.25
+US-2023-100417,2022-03-09,2022-03-14,Daniel Garcia,Home Office,United States,West,Arizona,Mesa,Technology,Computers,3943.82,595.92,2,0.2
+US-2023-100418,2022-06-07,2022-06-09,Jessica Hernandez,Home Office,United States,Central,Illinois,Naperville,Office Supplies,Art,65.43,3.37,4,0.15
+US-2023-100419,2022-04-13,2022-04-15,Jessica Martinez,Home Office,United States,Central,Texas,Houston,Furniture,Bookcases,1495.44,55.13,8,0.2
+US-2023-100420,2022-01-15,2022-01-22,Michael Williams,Corporate,United States,West,Arizona,Phoenix,Furniture,Chairs,3380.89,503.88,6,0.0
+US-2023-100421,2023-05-15,2023-05-20,Jennifer Miller,Home Office,United States,West,Arizona,Mesa,Technology,Computers,8941.69,2249.34,4,0.0
+US-2023-100422,2024-12-31,2025-01-04,Christopher Garcia,Consumer,United States,East,Virginia,Virginia Beach,Furniture,Bookcases,237.54,26.03,3,0.1
+US-2023-100423,2023-12-10,2023-12-14,Amanda Hernandez,Consumer,United States,East,Massachusetts,Boston,Office Supplies,Appliances,587.43,176.68,4,0.15
+US-2023-100424,2023-02-04,2023-02-09,David Martinez,Consumer,United States,South,Florida,Miami,Furniture,Furnishings,1879.43,287.59,8,0.0
+US-2023-100425,2023-11-12,2023-11-17,John Anderson,Corporate,United States,West,Washington,Spokane,Furniture,Furnishings,1635.44,33.79,6,0.25
+US-2023-100426,2024-12-21,2024-12-22,John Hernandez,Consumer,United States,South,North Carolina,Greensboro,Office Supplies,Labels,55.41,4.18,3,0.0
+US-2023-100427,2024-01-02,2024-01-07,Melissa Miller,Corporate,United States,East,New Jersey,Newark,Furniture,Bookcases,4289.66,645.78,9,0.0
+US-2023-100428,2024-01-12,2024-01-14,Michael Rodriguez,Home Office,United States,West,Nevada,Las Vegas,Office Supplies,Envelopes,86.14,12.41,9,0.1
+US-2023-100429,2023-05-19,2023-05-20,James Garcia,Corporate,United States,Central,Illinois,Naperville,Office Supplies,Art,504.79,178.65,8,0.0
+US-2023-100430,2022-01-20,2022-01-21,James Johnson,Home Office,United States,South,Georgia,Atlanta,Office Supplies,Art,57.95,21.45,2,0.25
+US-2023-100431,2023-07-19,2023-07-21,Amanda Garcia,Consumer,United States,West,Oregon,Eugene,Office Supplies,Art,482.95,130.1,7,0.2
+US-2023-100432,2023-10-12,2023-10-18,Sarah Thomas,Corporate,United States,Central,Illinois,Naperville,Office Supplies,Appliances,265.46,110.53,3,0.0
+US-2023-100433,2023-08-17,2023-08-24,John Jones,Consumer,United States,Central,Texas,Austin,Office Supplies,Art,489.81,181.42,6,0.0
+US-2023-100434,2024-11-12,2024-11-13,David Hernandez,Corporate,United States,East,New Jersey,Jersey City,Technology,Computers,16323.89,4064.03,8,0.0
+US-2023-100435,2024-04-12,2024-04-19,William Thomas,Consumer,United States,West,California,San Diego,Office Supplies,Appliances,275.34,71.2,2,0.15
+US-2023-100436,2024-10-13,2024-10-18,Robert Anderson,Corporate,United States,East,New York,Albany,Office Supplies,Paper,14.55,19.33,1,0.15
+US-2023-100437,2022-01-29,2022-02-02,Michael Martinez,Home Office,United States,Central,Wisconsin,Milwaukee,Furniture,Tables,1120.14,161.57,1,0.0
+US-2023-100438,2022-05-18,2022-05-22,Daniel Miller,Home Office,United States,South,Florida,Miami,Furniture,Tables,1220.9,181.28,8,0.0
+US-2023-100439,2023-05-30,2023-06-04,Emily Miller,Home Office,United States,West,California,San Diego,Office Supplies,Fasteners,47.42,28.56,3,0.25
+US-2023-100440,2023-03-09,2023-03-11,Jessica Rodriguez,Corporate,United States,South,Louisiana,Shreveport,Office Supplies,Appliances,324.9,86.35,8,0.25
+US-2023-100441,2024-09-10,2024-09-16,James Williams,Home Office,United States,East,New Jersey,Newark,Furniture,Furnishings,1866.24,65.01,10,0.25
+US-2023-100442,2023-05-21,2023-05-26,Amanda Hernandez,Corporate,United States,Central,Ohio,Cleveland,Office Supplies,Labels,259.04,83.77,8,0.0
+US-2023-100443,2024-05-09,2024-05-10,Melissa Lopez,Home Office,United States,East,Massachusetts,Worcester,Office Supplies,Paper,235.76,70.74,4,0.25
+US-2023-100444,2023-08-28,2023-09-03,Ashley Miller,Corporate,United States,Central,Michigan,Grand Rapids,Furniture,Chairs,3596.2,523.0,5,0.0
+US-2023-100445,2022-09-16,2022-09-23,Daniel Wilson,Corporate,United States,West,Oregon,Salem,Furniture,Bookcases,475.46,69.32,1,0.0
+US-2023-100446,2022-05-09,2022-05-13,Sarah Rodriguez,Corporate,United States,Central,Michigan,Lansing,Office Supplies,Binders,120.01,41.52,10,0.0
+US-2023-100447,2023-10-01,2023-10-06,Christopher Garcia,Consumer,United States,East,New York,Buffalo,Furniture,Bookcases,447.48,30.21,4,0.2
+US-2023-100448,2022-08-19,2022-08-20,Melissa Davis,Corporate,United States,Central,Texas,Houston,Technology,Accessories,110.59,33.84,2,0.2
+US-2023-100449,2022-05-03,2022-05-08,Sarah Williams,Corporate,United States,East,New Jersey,Jersey City,Office Supplies,Labels,204.93,73.86,6,0.0
+US-2023-100450,2022-04-10,2022-04-16,Daniel Hernandez,Home Office,United States,South,Georgia,Savannah,Office Supplies,Paper,217.48,69.22,5,0.2
+US-2023-100451,2022-08-23,2022-08-25,Melissa Thomas,Corporate,United States,West,Arizona,Mesa,Technology,Phones,3102.74,639.63,7,0.1
+US-2023-100452,2022-01-20,2022-01-22,David Rodriguez,Consumer,United States,South,Georgia,Savannah,Technology,Accessories,52.76,23.74,1,0.25
+US-2023-100453,2023-04-10,2023-04-11,Sarah Smith,Consumer,United States,South,Florida,Orlando,Furniture,Tables,4501.67,207.76,9,0.2
+US-2023-100454,2023-04-21,2023-04-24,James Miller,Consumer,United States,Central,Wisconsin,Madison,Technology,Phones,7823.08,1941.19,9,0.0
+US-2023-100455,2022-07-16,2022-07-19,Ashley Wilson,Home Office,United States,West,Washington,Tacoma,Office Supplies,Envelopes,76.18,41.25,5,0.0
+US-2023-100456,2022-08-25,2022-08-29,Sarah Hernandez,Consumer,United States,Central,Texas,San Antonio,Furniture,Bookcases,1427.13,216.84,9,0.0
+US-2023-100457,2022-12-19,2022-12-24,Robert Miller,Consumer,United States,South,Louisiana,Shreveport,Furniture,Furnishings,542.23,31.98,5,0.25
+US-2023-100458,2024-12-24,2024-12-29,David Hernandez,Home Office,United States,Central,Texas,Houston,Office Supplies,Envelopes,28.57,17.54,3,0.0
+US-2023-100459,2023-12-09,2023-12-16,Jessica Wilson,Consumer,United States,East,Massachusetts,Worcester,Technology,Phones,8494.44,1288.6,10,0.2
+US-2023-100460,2023-07-19,2023-07-26,Melissa Hernandez,Consumer,United States,West,Nevada,Reno,Furniture,Bookcases,1331.84,210.56,3,0.0
+US-2023-100461,2022-07-23,2022-07-29,Jessica Davis,Home Office,United States,South,Louisiana,Baton Rouge,Furniture,Bookcases,3360.68,158.22,10,0.2
+US-2023-100462,2022-02-05,2022-02-12,Jennifer Jones,Consumer,United States,West,Arizona,Tucson,Furniture,Tables,973.72,71.34,1,0.15
+US-2023-100463,2022-01-29,2022-01-30,Sarah Rodriguez,Corporate,United States,Central,Wisconsin,Madison,Office Supplies,Fasteners,36.09,1.48,4,0.0
+US-2023-100464,2022-08-21,2022-08-25,John Wilson,Corporate,United States,South,Florida,Orlando,Furniture,Tables,1167.16,172.74,1,0.0
+US-2023-100465,2022-03-01,2022-03-06,Jennifer Jones,Corporate,United States,South,Georgia,Atlanta,Furniture,Tables,727.59,38.09,2,0.15
+US-2023-100466,2024-02-06,2024-02-07,Amanda Thomas,Home Office,United States,South,Georgia,Augusta,Technology,Computers,1752.92,367.66,4,0.1
+US-2023-100467,2024-10-25,2024-10-30,Amanda Jones,Consumer,United States,South,Louisiana,New Orleans,Furniture,Furnishings,1562.07,218.01,5,0.0
+US-2023-100468,2024-08-04,2024-08-10,Melissa Rodriguez,Consumer,United States,South,North Carolina,Greensboro,Office Supplies,Art,56.17,23.11,2,0.15
+US-2023-100469,2023-04-08,2023-04-10,Robert Garcia,Corporate,United States,East,Virginia,Norfolk,Office Supplies,Envelopes,36.51,-1.91,1,0.0
+US-2023-100470,2024-08-20,2024-08-24,Amanda Wilson,Home Office,United States,South,Louisiana,Shreveport,Office Supplies,Art,356.99,83.49,6,0.25
+US-2023-100471,2023-07-15,2023-07-17,Michael Garcia,Corporate,United States,Central,Michigan,Detroit,Furniture,Furnishings,2053.23,223.42,9,0.1
+US-2023-100472,2023-11-18,2023-11-22,Emily Miller,Consumer,United States,West,California,Sacramento,Office Supplies,Storage,82.69,20.39,1,0.1
+US-2023-100473,2024-07-08,2024-07-15,Melissa Anderson,Home Office,United States,West,Oregon,Eugene,Technology,Phones,3785.04,749.45,5,0.1
+US-2023-100474,2023-08-19,2023-08-23,John Smith,Corporate,United States,East,Pennsylvania,Philadelphia,Office Supplies,Fasteners,36.36,26.93,5,0.2
+US-2023-100475,2022-02-10,2022-02-13,Robert Lopez,Corporate,United States,Central,Texas,Austin,Office Supplies,Binders,139.12,54.07,4,0.0
+US-2023-100476,2024-05-01,2024-05-08,Sarah Garcia,Corporate,United States,South,Florida,Orlando,Technology,Computers,2155.95,521.3,1,0.0
+US-2023-100477,2024-04-29,2024-04-30,William Rodriguez,Corporate,United States,West,Oregon,Portland,Technology,Accessories,2126.88,369.19,10,0.15
+US-2023-100478,2022-08-22,2022-08-27,David Martinez,Home Office,United States,West,Washington,Spokane,Office Supplies,Labels,27.29,8.98,1,0.0
+US-2023-100479,2024-09-28,2024-10-05,Sarah Garcia,Home Office,United States,West,California,Los Angeles,Office Supplies,Fasteners,123.54,32.96,9,0.15
+US-2023-100480,2022-06-12,2022-06-14,Ashley Garcia,Consumer,United States,East,Virginia,Richmond,Technology,Accessories,192.78,66.36,1,0.0
+US-2023-100481,2024-06-22,2024-06-29,Jennifer Miller,Home Office,United States,South,Florida,Jacksonville,Technology,Accessories,237.63,37.23,1,0.1
+US-2023-100482,2022-06-24,2022-06-27,Amanda Lopez,Consumer,United States,South,Louisiana,New Orleans,Furniture,Chairs,5978.12,885.55,7,0.0
+US-2023-100483,2023-10-02,2023-10-04,Amanda Brown,Corporate,United States,South,Georgia,Augusta,Furniture,Tables,5486.5,152.41,8,0.25
+US-2023-100484,2024-05-27,2024-05-31,Jessica Johnson,Consumer,United States,Central,Texas,San Antonio,Furniture,Furnishings,622.26,78.23,4,0.0
+US-2023-100485,2022-07-12,2022-07-16,Michael Williams,Home Office,United States,South,Tennessee,Knoxville,Furniture,Tables,5362.85,552.12,7,0.1
+US-2023-100486,2023-06-18,2023-06-19,John Martinez,Consumer,United States,East,Virginia,Norfolk,Office Supplies,Envelopes,236.84,96.92,8,0.0
+US-2023-100487,2023-03-31,2023-04-03,Sarah Hernandez,Corporate,United States,East,Pennsylvania,Pittsburgh,Technology,Computers,13639.65,3404.98,8,0.0
+US-2023-100488,2024-01-06,2024-01-13,Jessica Jones,Consumer,United States,Central,Texas,San Antonio,Technology,Computers,4847.85,1208.09,6,0.0
+US-2023-100489,2023-11-25,2023-11-29,Daniel Garcia,Corporate,United States,East,New Jersey,Jersey City,Furniture,Tables,2567.55,404.92,3,0.0
+US-2023-100490,2023-11-30,2023-12-02,William Martinez,Corporate,United States,Central,Ohio,Cincinnati,Furniture,Tables,4875.76,362.66,6,0.15
+US-2023-100491,2022-10-20,2022-10-25,Daniel Johnson,Home Office,United States,East,New York,Buffalo,Furniture,Tables,698.14,1.07,1,0.25
+US-2023-100492,2022-05-23,2022-05-28,Michael Jones,Home Office,United States,South,Tennessee,Nashville,Office Supplies,Appliances,726.18,170.25,4,0.2
+US-2023-100493,2024-01-30,2024-02-05,John Miller,Consumer,United States,South,North Carolina,Greensboro,Technology,Machines,960.43,244.94,3,0.0
+US-2023-100494,2024-08-05,2024-08-10,Robert Brown,Corporate,United States,East,Virginia,Virginia Beach,Furniture,Tables,386.83,53.27,1,0.0
+US-2023-100495,2022-04-30,2022-05-01,James Johnson,Home Office,United States,West,Oregon,Portland,Technology,Machines,3426.81,870.6,9,0.0
+US-2023-100496,2023-03-21,2023-03-28,Sarah Hernandez,Corporate,United States,Central,Illinois,Naperville,Office Supplies,Paper,158.18,21.07,3,0.25
+US-2023-100497,2023-02-16,2023-02-23,Christopher Garcia,Corporate,United States,South,North Carolina,Raleigh,Office Supplies,Envelopes,88.88,2.7,4,0.25
+US-2023-100498,2023-12-19,2023-12-20,Jennifer Johnson,Home Office,United States,South,Louisiana,New Orleans,Furniture,Furnishings,549.71,90.29,8,0.0
+US-2023-100499,2022-07-11,2022-07-13,James Davis,Corporate,United States,South,North Carolina,Raleigh,Office Supplies,Binders,110.21,41.34,9,0.0
+US-2023-100500,2023-02-24,2023-02-25,Michael Lopez,Consumer,United States,West,Arizona,Phoenix,Furniture,Chairs,998.68,40.14,5,0.25
+US-2023-100501,2024-08-07,2024-08-14,William Thomas,Consumer,United States,East,Virginia,Norfolk,Furniture,Furnishings,1227.47,56.55,8,0.2
+US-2023-100502,2023-11-26,2023-12-01,William Lopez,Home Office,United States,West,California,San Diego,Office Supplies,Appliances,633.86,224.96,2,0.0
+US-2023-100503,2022-05-14,2022-05-16,Emily Davis,Corporate,United States,East,New York,Rochester,Technology,Phones,6394.23,1579.82,9,0.0
+US-2023-100504,2024-10-24,2024-10-25,Amanda Jones,Consumer,United States,East,Pennsylvania,Harrisburg,Furniture,Bookcases,2437.5,113.43,10,0.2
+US-2023-100505,2022-09-07,2022-09-09,Emily Smith,Corporate,United States,East,New Jersey,Jersey City,Office Supplies,Art,103.83,9.03,3,0.2
+US-2023-100506,2024-03-22,2024-03-26,Michael Thomas,Home Office,United States,South,North Carolina,Greensboro,Technology,Machines,1419.61,371.78,9,0.0
+US-2023-100507,2024-08-18,2024-08-20,Jessica Davis,Corporate,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Appliances,1458.25,504.39,5,0.0
+US-2023-100508,2023-08-15,2023-08-16,David Lopez,Home Office,United States,Central,Michigan,Detroit,Technology,Computers,4213.31,507.58,4,0.25
+US-2023-100509,2023-12-11,2023-12-16,Ashley Smith,Corporate,United States,West,Nevada,Henderson,Technology,Machines,3532.38,892.61,6,0.0
+US-2023-100510,2022-12-04,2022-12-09,Daniel Davis,Consumer,United States,West,Oregon,Salem,Office Supplies,Envelopes,329.17,117.01,9,0.0
+US-2023-100511,2024-06-02,2024-06-07,David Lopez,Home Office,United States,West,California,San Francisco,Technology,Phones,4523.47,1113.27,9,0.0
+US-2023-100512,2022-10-07,2022-10-11,Christopher Anderson,Consumer,United States,Central,Texas,San Antonio,Furniture,Bookcases,1331.33,63.34,7,0.2
+US-2023-100513,2024-09-27,2024-10-02,Daniel Rodriguez,Consumer,United States,West,Nevada,Henderson,Technology,Accessories,534.11,133.75,2,0.0
+US-2023-100514,2023-02-12,2023-02-15,William Jones,Consumer,United States,West,Washington,Seattle,Technology,Computers,19063.89,3345.54,9,0.15
+US-2023-100515,2023-02-03,2023-02-07,David Thomas,Home Office,United States,East,New Jersey,Newark,Furniture,Chairs,662.28,65.26,1,0.15
+US-2023-100516,2022-10-29,2022-11-04,James Williams,Consumer,United States,South,Tennessee,Memphis,Technology,Computers,8136.56,1202.31,6,0.2
+US-2023-100517,2023-04-23,2023-04-25,Emily Smith,Home Office,United States,West,Arizona,Phoenix,Office Supplies,Appliances,702.9,260.92,6,0.0
+US-2023-100518,2023-12-31,2024-01-07,James Jones,Consumer,United States,South,North Carolina,Charlotte,Technology,Machines,1124.01,276.93,5,0.0
+US-2023-100519,2022-09-20,2022-09-24,Robert Johnson,Corporate,United States,Central,Wisconsin,Green Bay,Technology,Accessories,127.19,31.83,7,0.2
+US-2023-100520,2023-08-06,2023-08-09,Michael Davis,Corporate,United States,West,Washington,Seattle,Furniture,Bookcases,1113.84,86.52,3,0.15
+US-2023-100521,2024-07-13,2024-07-20,Jessica Anderson,Home Office,United States,West,Washington,Seattle,Technology,Machines,4300.75,651.33,9,0.2
+US-2023-100522,2022-02-28,2022-03-02,Michael Brown,Consumer,United States,Central,Michigan,Grand Rapids,Furniture,Bookcases,194.83,13.32,3,0.25
+US-2023-100523,2024-12-21,2024-12-25,John Brown,Corporate,United States,East,Massachusetts,Springfield,Furniture,Tables,4530.21,689.67,9,0.0
+US-2023-100524,2022-03-24,2022-03-31,Jennifer Williams,Corporate,United States,West,California,Los Angeles,Furniture,Furnishings,559.41,59.73,3,0.1
+US-2023-100525,2022-08-25,2022-09-01,James Johnson,Home Office,United States,Central,Illinois,Springfield,Office Supplies,Envelopes,301.76,79.2,6,0.15
+US-2023-100526,2022-02-11,2022-02-18,Amanda Hernandez,Home Office,United States,West,California,Los Angeles,Office Supplies,Fasteners,31.77,22.15,5,0.25
+US-2023-100527,2023-01-30,2023-02-05,James Anderson,Consumer,United States,Central,Wisconsin,Milwaukee,Office Supplies,Art,453.61,161.56,6,0.0
+US-2023-100528,2023-02-25,2023-02-28,James Jones,Home Office,United States,South,Georgia,Atlanta,Office Supplies,Binders,79.34,19.11,7,0.0
+US-2023-100529,2022-04-16,2022-04-20,Sarah Anderson,Consumer,United States,East,New York,Albany,Office Supplies,Appliances,373.64,135.59,2,0.0
+US-2023-100530,2024-02-08,2024-02-14,Jessica Miller,Corporate,United States,West,Nevada,Henderson,Technology,Machines,1025.27,174.71,8,0.15
+US-2023-100531,2022-04-06,2022-04-07,Robert Williams,Consumer,United States,Central,Michigan,Lansing,Technology,Phones,2601.61,661.13,4,0.0
+US-2023-100532,2022-03-08,2022-03-10,Melissa Johnson,Corporate,United States,South,Georgia,Atlanta,Technology,Machines,3015.6,530.03,7,0.15
+US-2023-100533,2023-08-23,2023-08-26,Robert Rodriguez,Consumer,United States,West,Oregon,Portland,Technology,Phones,4287.71,651.25,6,0.2
+US-2023-100534,2024-08-24,2024-08-27,Robert Brown,Consumer,United States,South,Tennessee,Memphis,Furniture,Tables,1518.04,116.18,5,0.15
+US-2023-100535,2022-05-22,2022-05-28,Jennifer Rodriguez,Home Office,United States,South,Florida,Tampa,Office Supplies,Envelopes,87.23,5.03,2,0.2
+US-2023-100536,2023-06-08,2023-06-11,Daniel Williams,Corporate,United States,West,Oregon,Portland,Technology,Accessories,2090.5,514.48,10,0.0
+US-2023-100537,2022-08-02,2022-08-06,Jennifer Rodriguez,Home Office,United States,West,Nevada,Reno,Technology,Computers,396.0,62.47,1,0.25
+US-2023-100538,2023-03-19,2023-03-24,Michael Jones,Home Office,United States,West,Nevada,Reno,Furniture,Bookcases,1966.57,51.02,8,0.25
+US-2023-100539,2022-01-20,2022-01-26,Jennifer Hernandez,Consumer,United States,South,North Carolina,Greensboro,Furniture,Furnishings,1223.58,180.9,8,0.0
+US-2023-100540,2023-01-22,2023-01-24,James Johnson,Corporate,United States,South,Georgia,Augusta,Furniture,Bookcases,1088.76,179.85,3,0.0
+US-2023-100541,2024-06-15,2024-06-22,David Williams,Home Office,United States,West,California,Sacramento,Technology,Phones,647.31,82.54,2,0.2
+US-2023-100542,2024-07-31,2024-08-01,John Williams,Corporate,United States,South,Tennessee,Nashville,Office Supplies,Art,577.7,133.36,9,0.25
+US-2023-100543,2022-06-20,2022-06-25,Amanda Davis,Consumer,United States,West,Washington,Spokane,Technology,Phones,725.46,186.49,3,0.0
+US-2023-100544,2024-06-24,2024-07-01,Melissa Wilson,Home Office,United States,South,Florida,Orlando,Technology,Machines,598.93,150.99,1,0.0
+US-2023-100545,2024-08-13,2024-08-19,Melissa Smith,Home Office,United States,West,Arizona,Tucson,Furniture,Bookcases,1392.24,199.17,4,0.0
+US-2023-100546,2022-11-24,2022-11-27,William Johnson,Corporate,United States,Central,Texas,Dallas,Furniture,Tables,6593.5,973.7,6,0.0
+US-2023-100547,2023-02-01,2023-02-05,Sarah Wilson,Consumer,United States,East,New Jersey,Newark,Office Supplies,Envelopes,162.59,45.43,10,0.15
+US-2023-100548,2024-07-11,2024-07-18,Christopher Wilson,Home Office,United States,South,Louisiana,Baton Rouge,Technology,Phones,4589.24,1159.25,8,0.0
+US-2023-100549,2023-06-14,2023-06-20,William Williams,Corporate,United States,South,Georgia,Atlanta,Furniture,Furnishings,231.47,33.16,5,0.0
+US-2023-100550,2023-11-25,2023-11-30,Robert Garcia,Consumer,United States,East,Pennsylvania,Pittsburgh,Technology,Computers,15264.93,3808.43,7,0.0
+US-2023-100551,2022-03-25,2022-03-28,Robert Wilson,Corporate,United States,East,Pennsylvania,Harrisburg,Furniture,Chairs,1634.92,233.46,2,0.0
+US-2023-100552,2024-08-08,2024-08-12,Daniel Jones,Home Office,United States,South,Tennessee,Nashville,Furniture,Furnishings,416.23,74.56,6,0.0
+US-2023-100553,2022-04-28,2022-05-01,Emily Lopez,Consumer,United States,South,Tennessee,Nashville,Furniture,Bookcases,2497.78,134.04,10,0.2
+US-2023-100554,2024-01-26,2024-01-27,Ashley Martinez,Corporate,United States,South,Louisiana,New Orleans,Office Supplies,Storage,835.4,249.41,5,0.15
+US-2023-100555,2022-10-08,2022-10-13,Melissa Smith,Consumer,United States,West,Oregon,Eugene,Office Supplies,Binders,34.63,0.52,1,0.2
+US-2023-100556,2023-08-24,2023-08-31,Michael Lopez,Home Office,United States,West,Oregon,Salem,Furniture,Furnishings,76.37,16.46,1,0.0
+US-2023-100557,2024-04-22,2024-04-27,Robert Jones,Corporate,United States,East,Pennsylvania,Philadelphia,Furniture,Bookcases,2331.13,339.05,7,0.0
+US-2023-100558,2024-08-15,2024-08-20,Michael Jones,Home Office,United States,West,Oregon,Eugene,Office Supplies,Labels,20.75,-12.14,2,0.2
+US-2023-100559,2023-08-08,2023-08-15,Melissa Johnson,Corporate,United States,Central,Wisconsin,Milwaukee,Technology,Machines,1086.05,205.26,6,0.1
+US-2023-100560,2023-10-20,2023-10-24,Jessica Martinez,Home Office,United States,Central,Illinois,Naperville,Technology,Phones,1050.77,202.6,3,0.15
+US-2023-100561,2024-09-14,2024-09-18,David Davis,Consumer,United States,Central,Illinois,Springfield,Office Supplies,Labels,169.46,75.27,10,0.0
+US-2023-100562,2023-09-22,2023-09-23,Ashley Jones,Home Office,United States,East,New Jersey,Newark,Technology,Accessories,1183.1,219.87,10,0.15
+US-2023-100563,2022-02-26,2022-03-01,Melissa Miller,Consumer,United States,Central,Ohio,Cincinnati,Technology,Machines,1422.15,264.56,4,0.15
+US-2023-100564,2023-05-31,2023-06-07,John Williams,Consumer,United States,West,Nevada,Reno,Office Supplies,Envelopes,12.45,-0.18,1,0.2
+US-2023-100565,2023-11-16,2023-11-21,Christopher Davis,Home Office,United States,Central,Michigan,Lansing,Technology,Phones,3213.53,809.15,9,0.0
+US-2023-100566,2022-03-30,2022-04-04,James Brown,Home Office,United States,West,Washington,Spokane,Technology,Computers,4681.33,836.07,6,0.15
+US-2023-100567,2024-01-06,2024-01-09,Ashley Johnson,Consumer,United States,Central,Texas,San Antonio,Office Supplies,Storage,1305.93,380.84,8,0.1
+US-2023-100568,2024-05-23,2024-05-28,James Davis,Consumer,United States,Central,Illinois,Springfield,Furniture,Tables,6025.06,902.15,6,0.0
+US-2023-100569,2024-02-14,2024-02-17,James Smith,Home Office,United States,South,North Carolina,Greensboro,Furniture,Tables,1017.72,84.88,5,0.15
+US-2023-100570,2023-06-26,2023-07-03,Christopher Smith,Home Office,United States,East,New York,Buffalo,Furniture,Bookcases,469.03,60.7,5,0.0
+US-2023-100571,2024-05-09,2024-05-13,Christopher Jones,Corporate,United States,Central,Illinois,Springfield,Office Supplies,Fasteners,154.86,67.33,7,0.0
+US-2023-100572,2024-06-24,2024-06-26,James Wilson,Home Office,United States,Central,Wisconsin,Green Bay,Furniture,Furnishings,2366.68,339.12,8,0.0
+US-2023-100573,2023-07-28,2023-08-04,James Lopez,Corporate,United States,West,Washington,Spokane,Furniture,Chairs,786.04,134.9,1,0.0
+US-2023-100574,2022-01-29,2022-01-31,William Miller,Corporate,United States,East,Massachusetts,Springfield,Office Supplies,Binders,269.74,49.34,9,0.25
+US-2023-100575,2022-07-09,2022-07-12,Ashley Miller,Corporate,United States,East,New Jersey,Newark,Furniture,Bookcases,1420.13,136.79,5,0.1
+US-2023-100576,2023-05-14,2023-05-18,Christopher Anderson,Consumer,United States,Central,Wisconsin,Milwaukee,Furniture,Furnishings,455.23,13.86,9,0.25
+US-2023-100577,2024-04-12,2024-04-16,Melissa Hernandez,Corporate,United States,South,Florida,Orlando,Furniture,Bookcases,235.94,18.94,1,0.0
+US-2023-100578,2024-08-01,2024-08-02,James Davis,Corporate,United States,West,Washington,Spokane,Furniture,Chairs,1557.65,80.37,8,0.2
+US-2023-100579,2024-05-29,2024-06-05,Michael Hernandez,Home Office,United States,Central,Ohio,Cincinnati,Furniture,Bookcases,2611.49,64.86,7,0.25
+US-2023-100580,2024-12-02,2024-12-05,Melissa Hernandez,Consumer,United States,West,Arizona,Mesa,Office Supplies,Binders,14.1,0.24,1,0.25
+US-2023-100581,2024-08-12,2024-08-16,James Jones,Home Office,United States,South,Louisiana,Shreveport,Office Supplies,Paper,395.47,106.73,8,0.1
+US-2023-100582,2022-12-30,2023-01-05,David Thomas,Consumer,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Paper,67.95,31.79,2,0.0
+US-2023-100583,2024-11-05,2024-11-08,Robert Williams,Corporate,United States,West,Washington,Seattle,Technology,Accessories,1049.04,137.81,6,0.25
+US-2023-100584,2022-12-19,2022-12-21,Jessica Johnson,Home Office,United States,South,North Carolina,Greensboro,Furniture,Furnishings,3344.27,499.03,9,0.0
+US-2023-100585,2022-01-18,2022-01-20,Michael Miller,Home Office,United States,Central,Texas,Dallas,Technology,Accessories,514.07,106.06,2,0.1
+US-2023-100586,2024-07-21,2024-07-26,Robert Brown,Home Office,United States,Central,Ohio,Columbus,Furniture,Tables,1335.13,218.2,5,0.0
+US-2023-100587,2022-10-08,2022-10-10,James Miller,Home Office,United States,West,Washington,Seattle,Technology,Computers,13151.83,2647.77,7,0.1
+US-2023-100588,2023-02-10,2023-02-17,Melissa Brown,Home Office,United States,South,North Carolina,Greensboro,Technology,Accessories,583.92,57.02,6,0.25
+US-2023-100589,2022-04-09,2022-04-14,Jennifer Davis,Home Office,United States,East,Massachusetts,Springfield,Office Supplies,Fasteners,88.87,48.49,4,0.0
+US-2023-100590,2022-05-02,2022-05-08,Christopher Miller,Home Office,United States,South,North Carolina,Charlotte,Technology,Accessories,250.53,29.04,5,0.2
+US-2023-100591,2022-08-02,2022-08-08,William Miller,Consumer,United States,South,Georgia,Augusta,Technology,Accessories,519.5,100.53,5,0.15
+US-2023-100592,2022-02-14,2022-02-15,Ashley Miller,Corporate,United States,West,Nevada,Henderson,Technology,Phones,4089.91,726.43,8,0.15
+US-2023-100593,2024-03-15,2024-03-18,Emily Hernandez,Corporate,United States,East,Pennsylvania,Philadelphia,Technology,Accessories,179.55,7.09,1,0.2
+US-2023-100594,2022-04-20,2022-04-25,John Garcia,Consumer,United States,Central,Ohio,Columbus,Technology,Machines,704.02,97.17,2,0.2
+US-2023-100595,2023-09-10,2023-09-13,William Jones,Corporate,United States,Central,Texas,Dallas,Office Supplies,Paper,623.31,204.07,8,0.0
+US-2023-100596,2024-07-01,2024-07-08,Daniel Johnson,Consumer,United States,West,Arizona,Mesa,Furniture,Furnishings,1439.03,128.73,7,0.1
+US-2023-100597,2022-10-15,2022-10-20,Sarah Wilson,Home Office,United States,South,Georgia,Savannah,Technology,Phones,9635.15,2392.15,9,0.0
+US-2023-100598,2022-03-30,2022-04-06,Robert Anderson,Consumer,United States,East,New York,Buffalo,Technology,Computers,10970.45,1369.28,6,0.25
+US-2023-100599,2023-04-30,2023-05-03,Christopher Davis,Corporate,United States,Central,Illinois,Naperville,Furniture,Bookcases,179.63,31.8,1,0.15
+US-2023-100600,2023-04-18,2023-04-23,Robert Hernandez,Corporate,United States,West,Oregon,Salem,Furniture,Chairs,2159.47,338.73,9,0.0
+US-2023-100601,2024-04-21,2024-04-25,David Smith,Home Office,United States,West,Arizona,Tucson,Office Supplies,Art,46.57,16.95,4,0.2
+US-2023-100602,2023-09-07,2023-09-14,Christopher Jones,Corporate,United States,East,New Jersey,Newark,Office Supplies,Envelopes,94.8,29.8,4,0.1
+US-2023-100603,2024-08-09,2024-08-14,David Johnson,Home Office,United States,Central,Michigan,Grand Rapids,Technology,Computers,17392.13,4364.65,9,0.0
+US-2023-100604,2023-04-13,2023-04-15,John Rodriguez,Home Office,United States,East,New Jersey,Newark,Technology,Phones,6206.43,1554.0,6,0.0
+US-2023-100605,2024-06-29,2024-06-30,Ashley Lopez,Consumer,United States,Central,Wisconsin,Milwaukee,Office Supplies,Fasteners,78.68,45.77,6,0.0
+US-2023-100606,2023-09-07,2023-09-14,Robert Anderson,Corporate,United States,South,North Carolina,Greensboro,Office Supplies,Binders,26.92,8.8,2,0.15
+US-2023-100607,2022-09-01,2022-09-08,Daniel Thomas,Corporate,United States,West,California,San Diego,Furniture,Chairs,4498.49,445.33,9,0.1
+US-2023-100608,2024-08-20,2024-08-27,Emily Thomas,Consumer,United States,South,Georgia,Savannah,Furniture,Tables,1258.08,197.96,4,0.0
+US-2023-100609,2023-03-04,2023-03-05,Robert Garcia,Corporate,United States,East,Pennsylvania,Harrisburg,Office Supplies,Labels,65.96,17.43,3,0.15
+US-2023-100610,2022-07-27,2022-07-28,Robert Wilson,Home Office,United States,East,New Jersey,Newark,Furniture,Chairs,3326.85,150.12,10,0.2
+US-2023-100611,2024-08-15,2024-08-18,Robert Garcia,Consumer,United States,South,Georgia,Savannah,Technology,Machines,4143.53,1035.03,6,0.0
+US-2023-100612,2023-06-10,2023-06-13,William Thomas,Consumer,United States,Central,Texas,Dallas,Office Supplies,Art,74.49,26.7,2,0.15
+US-2023-100613,2022-07-16,2022-07-22,Sarah Thomas,Corporate,United States,West,Nevada,Reno,Office Supplies,Labels,200.99,45.6,10,0.25
+US-2023-100614,2024-08-29,2024-09-03,Melissa Brown,Corporate,United States,East,Massachusetts,Springfield,Office Supplies,Fasteners,21.81,1.97,6,0.2
+US-2023-100615,2024-09-03,2024-09-06,Daniel Williams,Corporate,United States,South,Tennessee,Memphis,Technology,Phones,1432.91,274.83,5,0.1
+US-2023-100616,2024-08-02,2024-08-05,Jennifer Davis,Consumer,United States,Central,Illinois,Chicago,Technology,Phones,5902.56,1473.36,5,0.0
+US-2023-100617,2022-02-14,2022-02-15,Michael Smith,Corporate,United States,South,Florida,Miami,Technology,Computers,15451.82,2323.75,10,0.2
+US-2023-100618,2024-04-06,2024-04-07,Michael Williams,Home Office,United States,West,Nevada,Henderson,Furniture,Furnishings,595.13,104.46,6,0.0
+US-2023-100619,2024-03-28,2024-04-01,Michael Davis,Consumer,United States,South,North Carolina,Raleigh,Furniture,Chairs,759.19,95.8,5,0.1
+US-2023-100620,2024-12-21,2024-12-27,Ashley Wilson,Corporate,United States,Central,Michigan,Detroit,Furniture,Furnishings,1241.18,82.49,7,0.15
+US-2023-100621,2024-12-13,2024-12-20,Michael Martinez,Home Office,United States,West,Washington,Seattle,Technology,Machines,6295.66,1256.41,9,0.1
+US-2023-100622,2022-06-13,2022-06-19,John Jones,Home Office,United States,Central,Illinois,Springfield,Furniture,Furnishings,378.27,14.23,4,0.2
+US-2023-100623,2024-08-17,2024-08-18,William Johnson,Corporate,United States,East,New Jersey,Jersey City,Furniture,Chairs,930.88,50.43,3,0.15
+US-2023-100624,2022-04-20,2022-04-23,Sarah Garcia,Consumer,United States,South,Louisiana,Shreveport,Office Supplies,Storage,1447.45,525.32,10,0.0
+US-2023-100625,2024-04-02,2024-04-09,Robert Thomas,Consumer,United States,South,Florida,Tampa,Office Supplies,Fasteners,56.49,32.85,6,0.1
+US-2023-100626,2022-06-06,2022-06-13,Melissa Wilson,Home Office,United States,South,Tennessee,Knoxville,Office Supplies,Appliances,1497.22,534.85,5,0.0
+US-2023-100627,2024-07-02,2024-07-04,William Hernandez,Corporate,United States,South,Louisiana,Baton Rouge,Technology,Machines,159.57,43.6,1,0.0
+US-2023-100628,2023-03-11,2023-03-17,Melissa Hernandez,Home Office,United States,West,Arizona,Mesa,Office Supplies,Labels,194.7,47.65,10,0.15
+US-2023-100629,2022-12-03,2022-12-10,James Lopez,Corporate,United States,Central,Michigan,Detroit,Furniture,Tables,10488.59,1588.43,10,0.0
+US-2023-100630,2024-01-11,2024-01-16,David Smith,Home Office,United States,South,Florida,Orlando,Furniture,Furnishings,69.48,5.21,1,0.0
+US-2023-100631,2024-12-25,2025-01-01,Daniel Thomas,Consumer,United States,East,New York,Albany,Office Supplies,Paper,197.08,61.21,4,0.1
+US-2023-100632,2024-08-26,2024-08-30,John Johnson,Consumer,United States,West,Arizona,Tucson,Office Supplies,Envelopes,96.42,26.69,5,0.15
+US-2023-100633,2023-01-14,2023-01-19,Ashley Hernandez,Corporate,United States,Central,Illinois,Naperville,Technology,Phones,2925.23,718.71,4,0.0
+US-2023-100634,2024-08-08,2024-08-13,John Miller,Corporate,United States,Central,Texas,Austin,Office Supplies,Envelopes,109.6,20.31,3,0.0
+US-2023-100635,2023-08-02,2023-08-04,Michael Davis,Home Office,United States,South,Tennessee,Nashville,Office Supplies,Storage,398.63,154.43,2,0.0
+US-2023-100636,2022-06-19,2022-06-22,James Martinez,Consumer,United States,East,New Jersey,Jersey City,Furniture,Bookcases,421.67,47.65,1,0.0
+US-2023-100637,2024-02-01,2024-02-06,Sarah Miller,Consumer,United States,East,New York,Rochester,Office Supplies,Binders,315.58,85.63,9,0.1
+US-2023-100638,2024-04-05,2024-04-06,Emily Martinez,Consumer,United States,East,New York,Rochester,Office Supplies,Art,275.85,79.09,10,0.25
+US-2023-100639,2022-04-28,2022-05-05,Emily Hernandez,Consumer,United States,East,Virginia,Virginia Beach,Technology,Machines,2028.0,298.51,4,0.2
+US-2023-100640,2024-05-20,2024-05-27,Ashley Lopez,Home Office,United States,South,Tennessee,Knoxville,Technology,Phones,7150.16,1416.24,7,0.1
+US-2023-100641,2022-07-15,2022-07-19,Ashley Rodriguez,Corporate,United States,West,Washington,Spokane,Furniture,Bookcases,569.53,4.71,8,0.25
+US-2023-100642,2023-03-09,2023-03-13,Emily Johnson,Home Office,United States,South,Louisiana,Baton Rouge,Office Supplies,Fasteners,58.9,40.13,6,0.0
+US-2023-100643,2023-06-04,2023-06-11,Jennifer Lopez,Consumer,United States,West,California,Los Angeles,Technology,Computers,852.83,142.02,1,0.2
+US-2023-100644,2023-11-09,2023-11-14,David Williams,Consumer,United States,Central,Michigan,Lansing,Technology,Machines,1206.34,259.57,3,0.1
+US-2023-100645,2022-04-19,2022-04-20,Jessica Martinez,Corporate,United States,West,Nevada,Las Vegas,Furniture,Chairs,1264.68,193.94,3,0.0
+US-2023-100646,2022-03-13,2022-03-14,Jennifer Miller,Consumer,United States,West,Washington,Seattle,Office Supplies,Envelopes,331.82,101.34,7,0.0
+US-2023-100647,2024-07-04,2024-07-07,Daniel Brown,Consumer,United States,South,Tennessee,Nashville,Technology,Machines,833.45,191.57,5,0.0
+US-2023-100648,2023-11-10,2023-11-16,William Lopez,Corporate,United States,South,Tennessee,Nashville,Furniture,Bookcases,1522.81,109.2,6,0.15
+US-2023-100649,2022-07-11,2022-07-12,Amanda Hernandez,Home Office,United States,East,New York,New York City,Office Supplies,Art,244.14,47.36,9,0.2
+US-2023-100650,2022-08-16,2022-08-22,Emily Miller,Corporate,United States,East,New York,Albany,Office Supplies,Art,503.84,120.47,10,0.15
+US-2023-100651,2022-07-28,2022-08-01,Sarah Hernandez,Home Office,United States,South,Florida,Jacksonville,Technology,Computers,1565.45,379.16,1,0.0
+US-2023-100652,2024-01-26,2024-02-01,Jessica Wilson,Corporate,United States,East,Pennsylvania,Philadelphia,Technology,Accessories,945.52,202.86,9,0.1
+US-2023-100653,2024-08-20,2024-08-21,Michael Miller,Corporate,United States,Central,Michigan,Lansing,Furniture,Tables,633.13,26.96,1,0.2
+US-2023-100654,2022-05-09,2022-05-15,Robert Thomas,Corporate,United States,South,Louisiana,Shreveport,Office Supplies,Art,554.79,182.19,10,0.0
+US-2023-100655,2022-05-28,2022-06-04,Sarah Smith,Consumer,United States,West,Nevada,Reno,Furniture,Bookcases,3588.62,188.97,9,0.2
+US-2023-100656,2022-01-06,2022-01-08,William Hernandez,Home Office,United States,East,Virginia,Norfolk,Furniture,Chairs,1437.67,235.4,10,0.0
+US-2023-100657,2022-04-26,2022-04-28,Emily Martinez,Consumer,United States,South,Louisiana,Baton Rouge,Furniture,Chairs,2718.11,196.72,8,0.15
+US-2023-100658,2023-02-10,2023-02-16,Jennifer Garcia,Home Office,United States,East,New York,Rochester,Technology,Accessories,1063.68,271.88,6,0.0
+US-2023-100659,2022-03-01,2022-03-04,James Smith,Consumer,United States,West,Arizona,Mesa,Technology,Phones,5826.4,1159.8,7,0.1
+US-2023-100660,2022-03-07,2022-03-11,James Hernandez,Corporate,United States,Central,Texas,Houston,Technology,Computers,1334.82,334.04,1,0.0
+US-2023-100661,2023-05-24,2023-05-29,Melissa Thomas,Consumer,United States,West,Oregon,Eugene,Furniture,Tables,3474.3,360.43,5,0.1
+US-2023-100662,2024-02-20,2024-02-23,Daniel Smith,Consumer,United States,Central,Michigan,Lansing,Furniture,Bookcases,214.75,20.85,3,0.25
+US-2023-100663,2024-12-04,2024-12-10,Melissa Davis,Home Office,United States,South,Georgia,Savannah,Furniture,Furnishings,230.87,34.28,1,0.0
+US-2023-100664,2022-12-02,2022-12-04,Christopher Brown,Corporate,United States,East,New York,Buffalo,Furniture,Tables,2900.97,306.94,10,0.1
+US-2023-100665,2024-09-04,2024-09-09,Amanda Anderson,Home Office,United States,Central,Michigan,Lansing,Office Supplies,Labels,9.55,-4.93,1,0.15
+US-2023-100666,2022-05-17,2022-05-19,Michael Johnson,Home Office,United States,Central,Ohio,Cleveland,Technology,Phones,4371.56,865.07,5,0.1
+US-2023-100667,2024-04-23,2024-04-28,Melissa Anderson,Corporate,United States,South,North Carolina,Charlotte,Furniture,Tables,1825.99,291.64,2,0.0
+US-2023-100668,2022-09-25,2022-10-02,William Williams,Home Office,United States,Central,Michigan,Detroit,Furniture,Tables,6223.06,926.31,10,0.0
+US-2023-100669,2022-02-16,2022-02-17,James Wilson,Consumer,United States,West,Oregon,Portland,Office Supplies,Labels,209.12,52.28,10,0.15
+US-2023-100670,2023-11-11,2023-11-12,Jessica Davis,Consumer,United States,East,New Jersey,Newark,Technology,Machines,740.54,91.02,2,0.25
+US-2023-100671,2024-08-23,2024-08-24,Michael Lopez,Consumer,United States,Central,Ohio,Cleveland,Furniture,Furnishings,1355.23,223.27,9,0.0
+US-2023-100672,2022-10-28,2022-11-04,John Anderson,Corporate,United States,West,California,San Diego,Technology,Machines,5597.45,1418.43,10,0.0
+US-2023-100673,2022-06-05,2022-06-10,Jennifer Rodriguez,Consumer,United States,East,Massachusetts,Worcester,Technology,Accessories,481.85,67.38,3,0.15
+US-2023-100674,2023-04-21,2023-04-22,Jennifer Hernandez,Consumer,United States,South,North Carolina,Charlotte,Furniture,Tables,4453.12,111.66,7,0.25
+US-2023-100675,2023-02-19,2023-02-21,James Jones,Home Office,United States,Central,Wisconsin,Milwaukee,Office Supplies,Envelopes,464.53,158.39,9,0.0
+US-2023-100676,2024-06-10,2024-06-15,Jennifer Wilson,Home Office,United States,Central,Illinois,Springfield,Furniture,Tables,3364.48,335.54,10,0.1
+US-2023-100677,2022-01-28,2022-01-30,David Garcia,Home Office,United States,East,Virginia,Norfolk,Technology,Machines,3503.91,685.85,5,0.1
+US-2023-100678,2023-04-06,2023-04-11,Daniel Thomas,Corporate,United States,South,North Carolina,Raleigh,Office Supplies,Storage,467.41,162.01,3,0.0
+US-2023-100679,2024-01-20,2024-01-24,William Garcia,Home Office,United States,Central,Ohio,Cleveland,Technology,Accessories,955.09,177.01,8,0.1
+US-2023-100680,2022-03-12,2022-03-16,Michael Brown,Consumer,United States,West,Nevada,Reno,Office Supplies,Paper,247.29,66.49,10,0.25
+US-2023-100681,2022-09-16,2022-09-17,James Williams,Corporate,United States,East,New Jersey,Jersey City,Technology,Accessories,182.0,38.13,1,0.1
+US-2023-100682,2022-06-18,2022-06-24,Ashley Thomas,Corporate,United States,West,California,Sacramento,Furniture,Chairs,1861.38,147.7,5,0.15
+US-2023-100683,2023-02-04,2023-02-08,Amanda Davis,Consumer,United States,Central,Texas,San Antonio,Technology,Computers,2172.05,533.53,4,0.0
+US-2023-100684,2023-08-26,2023-08-28,Robert Jones,Consumer,United States,South,Louisiana,Baton Rouge,Furniture,Furnishings,2554.12,242.32,8,0.1
+US-2023-100685,2023-11-25,2023-11-30,Amanda Wilson,Consumer,United States,West,California,Los Angeles,Technology,Machines,2633.09,404.69,9,0.2
+US-2023-100686,2022-12-27,2023-01-03,Melissa Garcia,Consumer,United States,South,Georgia,Savannah,Office Supplies,Envelopes,372.81,145.75,9,0.0
+US-2023-100687,2023-09-14,2023-09-18,Ashley Hernandez,Corporate,United States,East,New York,New York City,Technology,Accessories,304.15,73.87,8,0.0
+US-2023-100688,2024-05-15,2024-05-20,Jessica Hernandez,Consumer,United States,South,Florida,Tampa,Office Supplies,Storage,520.44,100.81,9,0.25
+US-2023-100689,2024-05-28,2024-06-02,Jennifer Jones,Home Office,United States,West,Arizona,Tucson,Furniture,Chairs,525.72,10.36,3,0.25
+US-2023-100690,2022-01-06,2022-01-13,Emily Garcia,Corporate,United States,East,Massachusetts,Boston,Office Supplies,Art,127.55,35.16,9,0.0
+US-2023-100691,2022-08-12,2022-08-15,James Jones,Consumer,United States,Central,Ohio,Cleveland,Office Supplies,Binders,65.71,18.46,3,0.2
+US-2023-100692,2022-12-13,2022-12-14,James Davis,Consumer,United States,Central,Texas,Austin,Technology,Phones,3424.23,612.61,7,0.15
+US-2023-100693,2022-03-03,2022-03-04,Jennifer Johnson,Corporate,United States,West,Oregon,Portland,Technology,Accessories,603.1,163.18,8,0.0
+US-2023-100694,2022-02-04,2022-02-05,Emily Thomas,Home Office,United States,West,Arizona,Mesa,Technology,Accessories,2447.75,604.19,10,0.0
+US-2023-100695,2024-02-04,2024-02-07,Robert Johnson,Home Office,United States,East,New York,New York City,Technology,Accessories,734.71,93.97,7,0.2
+US-2023-100696,2023-10-07,2023-10-09,Melissa Wilson,Consumer,United States,South,Tennessee,Knoxville,Office Supplies,Binders,151.96,41.7,10,0.1
+US-2023-100697,2023-11-10,2023-11-16,Ashley Johnson,Home Office,United States,South,Georgia,Atlanta,Furniture,Chairs,187.78,9.8,2,0.2
+US-2023-100698,2024-09-11,2024-09-14,David Williams,Corporate,United States,South,Georgia,Savannah,Office Supplies,Labels,106.05,21.04,4,0.2
+US-2023-100699,2023-11-21,2023-11-25,Emily Smith,Consumer,United States,West,Washington,Seattle,Technology,Accessories,53.23,4.06,3,0.0
+US-2023-100700,2023-07-15,2023-07-20,Jessica Wilson,Home Office,United States,Central,Michigan,Grand Rapids,Furniture,Tables,1875.51,268.6,4,0.0
+US-2023-100701,2023-11-24,2023-11-29,Amanda Johnson,Consumer,United States,South,North Carolina,Raleigh,Technology,Computers,9518.42,1669.73,6,0.15
+US-2023-100702,2023-10-01,2023-10-07,Sarah Davis,Home Office,United States,West,Nevada,Las Vegas,Furniture,Furnishings,637.2,17.21,8,0.25
+US-2023-100703,2023-04-09,2023-04-15,Melissa Martinez,Corporate,United States,South,Louisiana,New Orleans,Furniture,Furnishings,259.27,14.66,1,0.25
+US-2023-100704,2023-02-01,2023-02-03,Melissa Brown,Consumer,United States,South,Georgia,Atlanta,Furniture,Chairs,188.41,-4.37,1,0.2
+US-2023-100705,2022-07-19,2022-07-22,James Thomas,Home Office,United States,East,New York,New York City,Furniture,Furnishings,406.31,-2.76,3,0.25
+US-2023-100706,2023-01-05,2023-01-07,Christopher Johnson,Consumer,United States,East,New York,Rochester,Furniture,Chairs,1307.55,22.49,8,0.25
+US-2023-100707,2022-11-13,2022-11-17,James Williams,Consumer,United States,Central,Texas,San Antonio,Office Supplies,Labels,309.86,112.57,8,0.0
+US-2023-100708,2023-01-19,2023-01-22,David Wilson,Home Office,United States,South,North Carolina,Raleigh,Technology,Accessories,47.92,23.7,2,0.0
+US-2023-100709,2022-03-18,2022-03-24,William Rodriguez,Consumer,United States,South,Florida,Orlando,Furniture,Bookcases,1611.54,236.28,8,0.0
+US-2023-100710,2022-10-10,2022-10-11,Jennifer Hernandez,Consumer,United States,East,Pennsylvania,Harrisburg,Office Supplies,Art,41.91,-1.28,1,0.2
+US-2023-100711,2024-07-22,2024-07-24,Sarah Anderson,Home Office,United States,Central,Texas,Houston,Furniture,Tables,650.4,86.39,2,0.0
+US-2023-100712,2022-11-15,2022-11-21,Robert Hernandez,Corporate,United States,East,Massachusetts,Worcester,Furniture,Chairs,2003.68,55.89,5,0.25
+US-2023-100713,2022-07-19,2022-07-25,Daniel Williams,Home Office,United States,West,Washington,Spokane,Furniture,Furnishings,237.77,5.99,2,0.1
+US-2023-100714,2022-02-06,2022-02-07,Sarah Johnson,Home Office,United States,West,California,Sacramento,Furniture,Tables,5367.21,533.65,8,0.1
+US-2023-100715,2022-10-06,2022-10-08,Ashley Miller,Home Office,United States,Central,Illinois,Springfield,Technology,Machines,3917.73,967.77,7,0.0
+US-2023-100716,2022-07-02,2022-07-04,Robert Rodriguez,Home Office,United States,South,Florida,Tampa,Technology,Machines,1616.53,237.82,7,0.2
+US-2023-100717,2024-10-04,2024-10-07,Robert Anderson,Home Office,United States,South,Tennessee,Memphis,Furniture,Furnishings,430.45,66.96,3,0.0
+US-2023-100718,2022-12-24,2022-12-30,John Thomas,Corporate,United States,West,Oregon,Portland,Office Supplies,Appliances,3457.8,1053.79,10,0.1
+US-2023-100719,2023-09-28,2023-10-01,Emily Jones,Home Office,United States,South,Louisiana,Shreveport,Furniture,Tables,1468.27,71.88,2,0.2
+US-2023-100720,2022-10-11,2022-10-13,David Martinez,Corporate,United States,East,Pennsylvania,Philadelphia,Furniture,Chairs,4880.89,712.44,6,0.0
+US-2023-100721,2022-02-08,2022-02-14,Sarah Johnson,Consumer,United States,South,North Carolina,Charlotte,Technology,Accessories,239.89,59.6,7,0.0
+US-2023-100722,2022-07-20,2022-07-25,Melissa Brown,Consumer,United States,Central,Texas,San Antonio,Technology,Machines,284.9,86.95,1,0.0
+US-2023-100723,2022-07-19,2022-07-22,Jessica Martinez,Home Office,United States,West,California,Los Angeles,Furniture,Furnishings,768.04,132.44,9,0.0
+US-2023-100724,2024-05-26,2024-05-27,Robert Rodriguez,Corporate,United States,South,Florida,Jacksonville,Office Supplies,Fasteners,8.38,-7.79,1,0.1
+US-2023-100725,2024-07-20,2024-07-23,Emily Garcia,Home Office,United States,South,Louisiana,New Orleans,Technology,Computers,9886.85,2482.14,6,0.0
+US-2023-100726,2023-04-21,2023-04-27,Ashley Jones,Consumer,United States,South,Georgia,Augusta,Office Supplies,Paper,50.05,13.46,2,0.0
+US-2023-100727,2024-06-25,2024-06-30,Jessica Hernandez,Consumer,United States,West,California,Sacramento,Office Supplies,Binders,162.23,60.52,6,0.0
+US-2023-100728,2023-10-01,2023-10-03,Michael Williams,Corporate,United States,South,Louisiana,Shreveport,Technology,Computers,10457.27,2631.12,6,0.0
+US-2023-100729,2022-01-02,2022-01-05,Ashley Brown,Corporate,United States,East,Pennsylvania,Harrisburg,Office Supplies,Art,817.97,296.62,9,0.0
+US-2023-100730,2024-12-17,2024-12-20,Ashley Davis,Home Office,United States,West,Washington,Seattle,Office Supplies,Binders,245.5,83.35,8,0.0
+US-2023-100731,2024-11-26,2024-11-29,Melissa Davis,Corporate,United States,South,Georgia,Atlanta,Furniture,Bookcases,1972.74,110.42,9,0.2
+US-2023-100732,2023-07-10,2023-07-16,Emily Thomas,Home Office,United States,West,Nevada,Reno,Technology,Machines,2589.57,633.36,5,0.0
+US-2023-100733,2022-05-12,2022-05-14,William Jones,Corporate,United States,East,Massachusetts,Worcester,Furniture,Tables,2754.55,135.84,7,0.2
+US-2023-100734,2022-07-18,2022-07-19,Jennifer Martinez,Home Office,United States,East,Pennsylvania,Harrisburg,Technology,Accessories,199.71,27.9,2,0.1
+US-2023-100735,2022-01-14,2022-01-19,John Lopez,Home Office,United States,West,Nevada,Las Vegas,Technology,Machines,3671.28,906.59,5,0.0
+US-2023-100736,2022-01-30,2022-02-05,Jennifer Wilson,Consumer,United States,South,Tennessee,Knoxville,Furniture,Chairs,1303.15,26.69,4,0.25
+US-2023-100737,2024-08-19,2024-08-20,James Lopez,Home Office,United States,West,Arizona,Phoenix,Technology,Machines,1302.99,337.88,3,0.0
+US-2023-100738,2022-02-18,2022-02-19,Amanda Johnson,Corporate,United States,West,Arizona,Phoenix,Furniture,Chairs,1119.95,45.97,2,0.2
+US-2023-100739,2024-10-05,2024-10-10,Jessica Anderson,Home Office,United States,West,Washington,Seattle,Office Supplies,Labels,314.99,78.55,10,0.1
+US-2023-100740,2024-06-14,2024-06-16,Emily Brown,Consumer,United States,Central,Ohio,Cleveland,Furniture,Chairs,1290.02,148.35,9,0.1
+US-2023-100741,2024-11-17,2024-11-22,Robert Martinez,Consumer,United States,South,Georgia,Atlanta,Office Supplies,Appliances,317.17,109.46,2,0.0
+US-2023-100742,2022-05-27,2022-06-01,Jennifer Thomas,Home Office,United States,South,North Carolina,Greensboro,Furniture,Furnishings,2732.22,49.54,10,0.25
+US-2023-100743,2022-10-13,2022-10-16,Amanda Johnson,Corporate,United States,South,North Carolina,Charlotte,Technology,Machines,1214.72,167.07,9,0.25
+US-2023-100744,2022-04-25,2022-04-30,Michael Brown,Consumer,United States,East,Massachusetts,Boston,Office Supplies,Storage,969.98,281.67,7,0.15
+US-2023-100745,2023-04-13,2023-04-18,Robert Wilson,Corporate,United States,Central,Texas,Austin,Technology,Computers,2151.81,539.74,3,0.0
+US-2023-100746,2023-01-27,2023-01-29,Ashley Johnson,Home Office,United States,Central,Texas,San Antonio,Office Supplies,Labels,151.52,72.56,5,0.0
+US-2023-100747,2023-10-05,2023-10-12,James Smith,Corporate,United States,South,North Carolina,Charlotte,Office Supplies,Paper,400.9,129.61,9,0.15
+US-2023-100748,2024-11-27,2024-12-01,Sarah Jones,Home Office,United States,East,New Jersey,Jersey City,Furniture,Chairs,1514.07,208.62,2,0.0
+US-2023-100749,2024-10-18,2024-10-25,William Jones,Consumer,United States,South,Georgia,Savannah,Furniture,Chairs,6919.29,511.86,10,0.15
+US-2023-100750,2022-12-01,2022-12-02,John Anderson,Consumer,United States,Central,Ohio,Cleveland,Furniture,Tables,964.44,18.09,2,0.25
+US-2023-100751,2024-10-20,2024-10-27,Daniel Anderson,Consumer,United States,Central,Ohio,Cincinnati,Technology,Computers,7124.18,1795.48,10,0.0
+US-2023-100752,2023-05-02,2023-05-05,Christopher Johnson,Corporate,United States,South,Louisiana,New Orleans,Furniture,Furnishings,556.84,102.68,4,0.0
+US-2023-100753,2024-09-03,2024-09-07,Ashley Miller,Home Office,United States,West,Washington,Tacoma,Technology,Accessories,1031.86,256.24,4,0.0
+US-2023-100754,2024-10-22,2024-10-23,Ashley Brown,Home Office,United States,Central,Michigan,Grand Rapids,Office Supplies,Art,610.89,202.95,7,0.0
+US-2023-100755,2024-10-18,2024-10-25,Sarah Smith,Corporate,United States,West,Washington,Seattle,Office Supplies,Storage,189.16,65.0,4,0.2
+US-2023-100756,2022-01-09,2022-01-11,David Smith,Home Office,United States,East,Virginia,Richmond,Technology,Accessories,1480.38,275.9,6,0.15
+US-2023-100757,2024-10-17,2024-10-23,John Jones,Consumer,United States,West,Washington,Tacoma,Furniture,Furnishings,1134.95,170.32,4,0.0
+US-2023-100758,2023-03-21,2023-03-24,Melissa Brown,Home Office,United States,West,Oregon,Eugene,Office Supplies,Envelopes,87.11,22.46,2,0.25
+US-2023-100759,2024-11-02,2024-11-09,James Jones,Home Office,United States,East,New Jersey,Newark,Office Supplies,Art,23.95,14.26,1,0.1
+US-2023-100760,2022-06-27,2022-07-04,Robert Martinez,Home Office,United States,West,Oregon,Eugene,Office Supplies,Art,40.8,5.35,5,0.0
+US-2023-100761,2022-04-24,2022-04-25,David Johnson,Home Office,United States,South,Tennessee,Nashville,Technology,Accessories,75.71,-0.09,2,0.25
+US-2023-100762,2023-03-22,2023-03-29,Sarah Wilson,Consumer,United States,East,Virginia,Richmond,Furniture,Tables,671.02,106.52,3,0.0
+US-2023-100763,2023-06-04,2023-06-09,Sarah Wilson,Corporate,United States,Central,Michigan,Grand Rapids,Technology,Phones,1641.22,424.32,5,0.0
+US-2023-100764,2023-04-08,2023-04-14,John Davis,Consumer,United States,West,Oregon,Portland,Technology,Accessories,279.92,41.37,9,0.15
+US-2023-100765,2022-06-16,2022-06-22,Ashley Smith,Home Office,United States,East,Virginia,Norfolk,Office Supplies,Binders,118.16,23.67,3,0.15
+US-2023-100766,2023-08-01,2023-08-06,James Johnson,Consumer,United States,South,Tennessee,Knoxville,Office Supplies,Storage,1286.39,439.64,10,0.0
+US-2023-100767,2022-01-13,2022-01-16,Ashley Wilson,Corporate,United States,South,Louisiana,Baton Rouge,Office Supplies,Labels,258.92,61.94,10,0.15
+US-2023-100768,2022-03-21,2022-03-22,Jessica Jones,Consumer,United States,West,Nevada,Las Vegas,Furniture,Furnishings,868.71,66.61,6,0.15
+US-2023-100769,2024-09-22,2024-09-23,Jessica Martinez,Consumer,United States,West,Oregon,Eugene,Technology,Accessories,1486.34,180.23,9,0.25
+US-2023-100770,2024-08-29,2024-08-30,Amanda Garcia,Corporate,United States,Central,Ohio,Cleveland,Technology,Phones,1778.72,221.03,2,0.25
+US-2023-100771,2023-06-05,2023-06-09,Jessica Wilson,Corporate,United States,South,North Carolina,Raleigh,Furniture,Bookcases,91.02,4.6,1,0.15
+US-2023-100772,2024-08-03,2024-08-05,Amanda Johnson,Home Office,United States,West,Nevada,Las Vegas,Technology,Computers,3003.4,438.54,9,0.2
+US-2023-100773,2023-01-04,2023-01-07,Ashley Hernandez,Home Office,United States,East,Pennsylvania,Pittsburgh,Furniture,Chairs,600.25,8.22,3,0.25
+US-2023-100774,2023-02-16,2023-02-18,Daniel Lopez,Consumer,United States,East,New York,New York City,Technology,Computers,10170.48,1258.5,9,0.25
+US-2023-100775,2022-03-11,2022-03-15,James Williams,Corporate,United States,South,Tennessee,Knoxville,Office Supplies,Art,102.3,34.93,4,0.2
+US-2023-100776,2024-03-22,2024-03-25,William Smith,Corporate,United States,South,Georgia,Savannah,Furniture,Bookcases,91.3,4.88,1,0.0
+US-2023-100777,2022-04-27,2022-05-04,Jessica Davis,Home Office,United States,South,Florida,Jacksonville,Office Supplies,Envelopes,316.54,102.06,9,0.1
+US-2023-100778,2024-02-04,2024-02-11,Amanda Anderson,Corporate,United States,Central,Wisconsin,Green Bay,Office Supplies,Paper,134.03,34.01,4,0.15
+US-2023-100779,2023-05-12,2023-05-19,Ashley Miller,Home Office,United States,South,Louisiana,New Orleans,Office Supplies,Fasteners,16.0,-0.87,1,0.25
+US-2023-100780,2023-05-08,2023-05-15,Emily Martinez,Home Office,United States,East,Massachusetts,Worcester,Furniture,Furnishings,1605.21,137.64,6,0.15
+US-2023-100781,2024-05-18,2024-05-23,Michael Anderson,Consumer,United States,West,Washington,Spokane,Office Supplies,Envelopes,62.51,-2.13,8,0.2
+US-2023-100782,2023-06-14,2023-06-21,William Anderson,Corporate,United States,East,Massachusetts,Boston,Office Supplies,Binders,224.33,59.81,8,0.15
+US-2023-100783,2023-01-06,2023-01-08,Sarah Garcia,Corporate,United States,Central,Illinois,Chicago,Office Supplies,Fasteners,34.33,19.1,5,0.2
+US-2023-100784,2023-02-07,2023-02-11,James Johnson,Corporate,United States,West,California,San Francisco,Furniture,Tables,5154.56,780.22,5,0.0
+US-2023-100785,2024-09-22,2024-09-28,Emily Thomas,Consumer,United States,East,Virginia,Norfolk,Furniture,Furnishings,328.34,42.48,2,0.0
+US-2023-100786,2023-10-28,2023-10-29,Christopher Thomas,Home Office,United States,Central,Ohio,Columbus,Technology,Accessories,849.94,218.59,3,0.0
+US-2023-100787,2023-11-16,2023-11-23,William Anderson,Corporate,United States,East,Pennsylvania,Philadelphia,Office Supplies,Envelopes,276.47,103.95,8,0.0
+US-2023-100788,2024-10-15,2024-10-17,Daniel Anderson,Consumer,United States,Central,Ohio,Cincinnati,Office Supplies,Envelopes,287.43,99.74,7,0.0
+US-2023-100789,2022-08-15,2022-08-19,Sarah Davis,Home Office,United States,Central,Michigan,Detroit,Office Supplies,Binders,13.2,2.35,1,0.25
+US-2023-100790,2024-12-14,2024-12-16,Jennifer Davis,Consumer,United States,West,Washington,Tacoma,Office Supplies,Appliances,521.89,150.21,2,0.15
+US-2023-100791,2023-09-17,2023-09-18,Jennifer Lopez,Consumer,United States,South,Tennessee,Knoxville,Technology,Accessories,1380.36,361.38,5,0.0
+US-2023-100792,2022-03-11,2022-03-13,Ashley Thomas,Corporate,United States,East,New Jersey,Newark,Office Supplies,Paper,42.88,25.94,1,0.2
+US-2023-100793,2022-03-27,2022-04-03,David Johnson,Consumer,United States,Central,Illinois,Chicago,Technology,Machines,328.55,76.22,1,0.0
+US-2023-100794,2023-08-13,2023-08-18,Emily Anderson,Home Office,United States,South,Louisiana,Baton Rouge,Technology,Accessories,179.74,40.25,4,0.25
+US-2023-100795,2024-06-15,2024-06-22,Christopher Lopez,Corporate,United States,Central,Texas,Houston,Furniture,Furnishings,1183.84,159.57,9,0.0
+US-2023-100796,2024-09-30,2024-10-01,Jessica Williams,Corporate,United States,South,Tennessee,Knoxville,Office Supplies,Paper,399.18,147.2,7,0.0
+US-2023-100797,2023-03-25,2023-03-30,Michael Williams,Corporate,United States,South,North Carolina,Raleigh,Office Supplies,Paper,71.57,38.47,2,0.0
+US-2023-100798,2022-09-28,2022-10-05,Melissa Thomas,Home Office,United States,West,Nevada,Henderson,Office Supplies,Labels,66.3,23.59,3,0.1
+US-2023-100799,2023-03-13,2023-03-14,Christopher Miller,Consumer,United States,Central,Michigan,Grand Rapids,Furniture,Furnishings,917.86,38.69,3,0.2
+US-2024-100800,2022-03-30,2022-04-03,Christopher Jones,Consumer,United States,Central,Ohio,Cleveland,Furniture,Bookcases,1283.89,83.26,4,0.2
+US-2024-100801,2022-05-12,2022-05-16,Jessica Hernandez,Consumer,United States,Central,Illinois,Chicago,Office Supplies,Fasteners,24.26,9.86,7,0.1
+US-2024-100802,2023-12-18,2023-12-19,Michael Brown,Consumer,United States,Central,Michigan,Lansing,Furniture,Tables,5271.23,129.87,8,0.25
+US-2024-100803,2022-05-16,2022-05-17,Melissa Thomas,Home Office,United States,Central,Wisconsin,Green Bay,Furniture,Furnishings,1559.44,106.98,5,0.15
+US-2024-100804,2023-10-14,2023-10-18,James Wilson,Corporate,United States,West,Arizona,Tucson,Technology,Accessories,1915.48,370.61,8,0.1
+US-2024-100805,2023-04-01,2023-04-06,William Jones,Home Office,United States,South,Florida,Miami,Furniture,Bookcases,416.85,31.56,1,0.1
+US-2024-100806,2023-06-07,2023-06-10,Christopher Williams,Consumer,United States,Central,Michigan,Detroit,Office Supplies,Art,144.4,33.86,2,0.0
+US-2024-100807,2023-11-14,2023-11-17,Emily Johnson,Consumer,United States,East,New York,New York City,Office Supplies,Labels,65.61,17.98,10,0.0
+US-2024-100808,2022-09-28,2022-09-30,Jennifer Thomas,Corporate,United States,East,Massachusetts,Worcester,Office Supplies,Storage,180.62,71.36,6,0.0
+US-2024-100809,2022-09-13,2022-09-20,John Rodriguez,Consumer,United States,West,Arizona,Phoenix,Furniture,Bookcases,345.26,22.28,5,0.2
+US-2024-100810,2024-09-07,2024-09-13,Robert Brown,Home Office,United States,East,Virginia,Norfolk,Furniture,Chairs,5898.86,893.55,10,0.0
+US-2024-100811,2022-08-12,2022-08-16,David Thomas,Consumer,United States,South,Louisiana,Baton Rouge,Technology,Accessories,262.21,39.39,2,0.2
+US-2024-100812,2023-10-13,2023-10-19,John Miller,Corporate,United States,South,North Carolina,Greensboro,Office Supplies,Binders,160.49,34.67,5,0.25
+US-2024-100813,2024-06-13,2024-06-17,Daniel Williams,Consumer,United States,Central,Texas,Houston,Office Supplies,Fasteners,109.96,39.41,5,0.0
+US-2024-100814,2023-09-21,2023-09-22,James Martinez,Corporate,United States,Central,Wisconsin,Madison,Furniture,Furnishings,423.66,65.34,2,0.0
+US-2024-100815,2024-02-28,2024-03-01,Ashley Thomas,Corporate,United States,South,Georgia,Augusta,Furniture,Bookcases,1764.16,257.01,6,0.0
+US-2024-100816,2024-07-03,2024-07-08,Christopher Davis,Corporate,United States,East,Massachusetts,Springfield,Office Supplies,Envelopes,149.09,58.96,3,0.15
+US-2024-100817,2022-09-28,2022-10-05,James Williams,Home Office,United States,South,Georgia,Atlanta,Office Supplies,Art,153.64,44.19,5,0.15
+US-2024-100818,2024-01-17,2024-01-19,David Anderson,Consumer,United States,East,Virginia,Richmond,Technology,Phones,851.29,216.91,2,0.0
+US-2024-100819,2022-03-11,2022-03-15,Michael Lopez,Home Office,United States,East,Virginia,Norfolk,Furniture,Chairs,686.9,122.66,1,0.0
+US-2024-100820,2022-06-27,2022-07-03,Emily Brown,Consumer,United States,East,New York,Rochester,Technology,Machines,3961.62,691.72,8,0.15
+US-2024-100821,2024-06-23,2024-06-29,Jessica Hernandez,Corporate,United States,South,Tennessee,Knoxville,Office Supplies,Art,193.07,71.7,5,0.0
+US-2024-100822,2023-02-03,2023-02-08,Melissa Garcia,Home Office,United States,West,Arizona,Tucson,Technology,Phones,901.07,169.35,1,0.15
+US-2024-100823,2023-08-30,2023-09-05,Emily Wilson,Consumer,United States,South,Tennessee,Memphis,Office Supplies,Fasteners,6.91,10.62,1,0.0
+US-2024-100824,2023-03-06,2023-03-10,Melissa Smith,Home Office,United States,East,Virginia,Richmond,Technology,Accessories,223.57,40.05,2,0.25
+US-2024-100825,2022-05-10,2022-05-14,Amanda Davis,Corporate,United States,Central,Michigan,Grand Rapids,Furniture,Chairs,3707.1,284.6,9,0.15
+US-2024-100826,2024-12-23,2024-12-27,Ashley Williams,Corporate,United States,Central,Texas,Houston,Technology,Phones,1481.53,254.87,6,0.15
+US-2024-100827,2023-10-01,2023-10-02,Daniel Jones,Consumer,United States,South,Tennessee,Memphis,Furniture,Chairs,1866.9,145.68,10,0.15
+US-2024-100828,2023-04-02,2023-04-08,Amanda Johnson,Consumer,United States,West,Nevada,Reno,Technology,Accessories,48.75,20.68,1,0.0
+US-2024-100829,2022-07-08,2022-07-15,James Anderson,Home Office,United States,Central,Ohio,Cincinnati,Furniture,Furnishings,740.28,103.3,2,0.0
+US-2024-100830,2024-01-28,2024-02-01,Sarah Smith,Consumer,United States,East,New Jersey,Newark,Office Supplies,Labels,238.84,85.52,6,0.0
+US-2024-100831,2023-10-01,2023-10-04,Sarah Smith,Consumer,United States,West,Arizona,Phoenix,Office Supplies,Fasteners,106.06,32.13,9,0.15
+US-2024-100832,2024-05-18,2024-05-25,Jennifer Wilson,Home Office,United States,West,Washington,Tacoma,Furniture,Tables,4844.26,466.06,5,0.1
+US-2024-100833,2023-01-03,2023-01-06,Emily Martinez,Home Office,United States,West,Oregon,Portland,Technology,Machines,5323.48,674.83,9,0.25
+US-2024-100834,2022-12-06,2022-12-11,Ashley Anderson,Corporate,United States,South,Georgia,Atlanta,Office Supplies,Paper,172.87,56.49,8,0.0
+US-2024-100835,2023-06-21,2023-06-26,James Smith,Consumer,United States,East,New Jersey,Jersey City,Office Supplies,Appliances,1002.64,262.87,5,0.2
+US-2024-100836,2022-07-29,2022-08-04,David Martinez,Home Office,United States,West,Washington,Seattle,Furniture,Bookcases,1160.28,97.09,5,0.15
+US-2024-100837,2024-02-25,2024-03-02,Jessica Thomas,Home Office,United States,Central,Illinois,Chicago,Technology,Accessories,72.48,8.19,1,0.25
+US-2024-100838,2024-05-18,2024-05-22,Jennifer Anderson,Corporate,United States,West,Oregon,Salem,Office Supplies,Art,58.27,3.91,3,0.25
+US-2024-100839,2022-06-20,2022-06-24,Melissa Miller,Home Office,United States,South,Florida,Jacksonville,Furniture,Furnishings,273.21,26.35,6,0.0
+US-2024-100840,2024-02-17,2024-02-21,Daniel Garcia,Corporate,United States,Central,Michigan,Lansing,Furniture,Bookcases,2217.8,119.49,8,0.2
+US-2024-100841,2024-06-02,2024-06-06,James Williams,Home Office,United States,East,New Jersey,Trenton,Technology,Accessories,2163.71,541.94,8,0.0
+US-2024-100842,2022-05-04,2022-05-09,David Johnson,Home Office,United States,Central,Texas,San Antonio,Office Supplies,Labels,29.26,-5.23,1,0.1
+US-2024-100843,2023-07-01,2023-07-04,Daniel Smith,Home Office,United States,West,Oregon,Salem,Technology,Computers,7285.62,1074.11,6,0.2
+US-2024-100844,2024-06-16,2024-06-23,Christopher Brown,Consumer,United States,South,North Carolina,Raleigh,Office Supplies,Art,569.5,217.57,8,0.0
+US-2024-100845,2022-07-05,2022-07-09,Robert Anderson,Consumer,United States,Central,Michigan,Lansing,Furniture,Chairs,6749.98,508.49,9,0.15
+US-2024-100846,2022-07-11,2022-07-13,Melissa Garcia,Corporate,United States,Central,Wisconsin,Milwaukee,Furniture,Furnishings,751.39,120.04,5,0.0
+US-2024-100847,2023-08-15,2023-08-18,Amanda Jones,Home Office,United States,East,Massachusetts,Springfield,Technology,Machines,1225.0,291.16,5,0.0
+US-2024-100848,2024-05-13,2024-05-18,David Johnson,Corporate,United States,East,New Jersey,Newark,Furniture,Chairs,1724.32,274.98,2,0.0
+US-2024-100849,2022-02-11,2022-02-18,Melissa Brown,Consumer,United States,South,Louisiana,New Orleans,Office Supplies,Binders,137.0,31.13,5,0.25
+US-2024-100850,2022-12-05,2022-12-08,David Martinez,Home Office,United States,South,Tennessee,Memphis,Office Supplies,Labels,74.39,24.12,6,0.25
+US-2024-100851,2024-03-29,2024-04-02,Ashley Thomas,Home Office,United States,Central,Wisconsin,Green Bay,Furniture,Bookcases,2686.76,182.95,8,0.15
+US-2024-100852,2022-10-20,2022-10-26,Emily Martinez,Home Office,United States,West,California,Los Angeles,Technology,Phones,7539.78,1884.82,7,0.0
+US-2024-100853,2022-12-25,2022-12-29,Emily Miller,Corporate,United States,West,Nevada,Henderson,Technology,Phones,670.43,97.07,2,0.2
+US-2024-100854,2024-06-08,2024-06-15,Jennifer Rodriguez,Consumer,United States,East,Virginia,Richmond,Office Supplies,Envelopes,23.75,20.8,2,0.25
+US-2024-100855,2022-08-19,2022-08-20,Michael Rodriguez,Consumer,United States,South,Tennessee,Memphis,Office Supplies,Fasteners,22.1,3.21,7,0.0
+US-2024-100856,2023-07-22,2023-07-25,William Miller,Home Office,United States,Central,Illinois,Chicago,Office Supplies,Labels,324.96,111.27,10,0.0
+US-2024-100857,2022-09-20,2022-09-21,William Lopez,Consumer,United States,West,Nevada,Reno,Technology,Accessories,32.47,3.28,2,0.0
+US-2024-100858,2022-05-20,2022-05-26,Jessica Davis,Home Office,United States,Central,Illinois,Chicago,Furniture,Bookcases,565.4,51.89,2,0.1
+US-2024-100859,2022-04-05,2022-04-07,Melissa Lopez,Consumer,United States,West,Washington,Seattle,Office Supplies,Labels,32.61,20.68,2,0.1
+US-2024-100860,2024-03-18,2024-03-19,Emily Brown,Consumer,United States,East,New York,Albany,Furniture,Furnishings,636.88,85.52,8,0.0
+US-2024-100861,2022-12-21,2022-12-25,Christopher Lopez,Home Office,United States,East,Massachusetts,Worcester,Office Supplies,Envelopes,101.82,46.65,2,0.0
+US-2024-100862,2024-09-18,2024-09-21,William Anderson,Consumer,United States,East,New York,Albany,Furniture,Bookcases,2435.99,349.87,9,0.0
+US-2024-100863,2024-12-27,2024-12-29,Emily Rodriguez,Corporate,United States,West,Washington,Seattle,Office Supplies,Storage,259.17,105.57,5,0.0
+US-2024-100864,2024-06-09,2024-06-13,Robert Hernandez,Consumer,United States,East,Massachusetts,Worcester,Office Supplies,Fasteners,53.9,37.5,6,0.0
+US-2024-100865,2024-11-22,2024-11-28,Amanda Lopez,Corporate,United States,East,New York,Rochester,Furniture,Furnishings,2859.86,286.18,8,0.1
+US-2024-100866,2023-03-01,2023-03-02,Michael Wilson,Home Office,United States,West,Oregon,Portland,Office Supplies,Art,797.41,297.69,8,0.0
+US-2024-100867,2022-05-27,2022-05-31,Jennifer Martinez,Corporate,United States,East,New Jersey,Jersey City,Furniture,Bookcases,305.61,44.95,1,0.1
+US-2024-100868,2023-08-08,2023-08-11,Melissa Wilson,Consumer,United States,East,Virginia,Virginia Beach,Technology,Accessories,1721.51,205.03,10,0.25
+US-2024-100869,2024-03-29,2024-04-02,Ashley Hernandez,Corporate,United States,West,Oregon,Portland,Furniture,Furnishings,257.44,47.88,1,0.0
+US-2024-100870,2024-08-12,2024-08-14,John Smith,Corporate,United States,East,Massachusetts,Springfield,Furniture,Bookcases,4428.78,649.74,9,0.0
+US-2024-100871,2022-11-09,2022-11-10,William Anderson,Home Office,United States,Central,Ohio,Cincinnati,Office Supplies,Storage,498.47,156.95,3,0.1
+US-2024-100872,2023-07-02,2023-07-07,Michael Miller,Corporate,United States,West,Arizona,Mesa,Furniture,Furnishings,1533.71,21.07,6,0.25
+US-2024-100873,2024-12-04,2024-12-09,Melissa Lopez,Home Office,United States,East,New York,New York City,Technology,Accessories,518.69,130.54,6,0.0
+US-2024-100874,2022-06-29,2022-07-06,Ashley Miller,Home Office,United States,East,Virginia,Virginia Beach,Technology,Computers,1860.48,295.85,1,0.2
+US-2024-100875,2023-05-03,2023-05-10,James Hernandez,Home Office,United States,South,Tennessee,Knoxville,Furniture,Furnishings,1894.13,197.84,7,0.1
+US-2024-100876,2024-02-01,2024-02-02,Amanda Anderson,Corporate,United States,West,Washington,Spokane,Furniture,Chairs,2938.46,87.61,5,0.25
+US-2024-100877,2024-10-01,2024-10-07,Michael Williams,Consumer,United States,Central,Wisconsin,Green Bay,Furniture,Tables,6009.62,466.11,6,0.15
+US-2024-100878,2022-10-12,2022-10-17,Jennifer Jones,Home Office,United States,East,Virginia,Norfolk,Office Supplies,Fasteners,16.1,-3.85,1,0.15
+US-2024-100879,2022-01-07,2022-01-14,Emily Wilson,Consumer,United States,Central,Ohio,Cleveland,Furniture,Tables,2134.03,329.97,8,0.0
+US-2024-100880,2023-05-28,2023-06-03,James Johnson,Consumer,United States,West,Washington,Spokane,Technology,Computers,6551.97,1619.3,5,0.0
+US-2024-100881,2023-02-10,2023-02-12,Robert Williams,Corporate,United States,East,Massachusetts,Springfield,Technology,Accessories,1735.27,270.93,9,0.2
+US-2024-100882,2023-10-28,2023-10-30,Jennifer Williams,Home Office,United States,East,Virginia,Virginia Beach,Office Supplies,Paper,189.0,83.05,4,0.0
+US-2024-100883,2023-06-15,2023-06-18,James Garcia,Corporate,United States,East,Virginia,Richmond,Furniture,Chairs,690.59,110.5,2,0.0
+US-2024-100884,2023-10-29,2023-11-02,Robert Martinez,Consumer,United States,Central,Wisconsin,Green Bay,Furniture,Tables,4752.52,719.12,4,0.0
+US-2024-100885,2022-02-01,2022-02-08,Daniel Johnson,Corporate,United States,Central,Ohio,Columbus,Technology,Computers,7716.73,1350.25,8,0.15
+US-2024-100886,2022-10-27,2022-10-31,John Garcia,Home Office,United States,Central,Illinois,Chicago,Furniture,Chairs,4809.07,723.77,6,0.0
+US-2024-100887,2023-08-02,2023-08-04,Jennifer Smith,Consumer,United States,South,Louisiana,Shreveport,Furniture,Bookcases,1616.56,234.81,8,0.0
+US-2024-100888,2022-07-28,2022-08-01,Michael Hernandez,Corporate,United States,South,North Carolina,Raleigh,Furniture,Furnishings,77.79,4.87,1,0.0
+US-2024-100889,2024-09-30,2024-10-07,John Miller,Home Office,United States,West,Oregon,Portland,Furniture,Furnishings,1804.38,250.93,7,0.0
+US-2024-100890,2024-07-22,2024-07-24,Robert Wilson,Corporate,United States,Central,Wisconsin,Green Bay,Technology,Phones,9682.48,1936.76,10,0.1
+US-2024-100891,2022-01-18,2022-01-24,William Johnson,Home Office,United States,Central,Ohio,Cleveland,Technology,Computers,6346.56,1570.08,5,0.0
+US-2024-100892,2024-09-26,2024-09-29,Melissa Lopez,Consumer,United States,West,Oregon,Eugene,Furniture,Chairs,6745.58,661.93,10,0.1
+US-2024-100893,2024-10-12,2024-10-15,James Williams,Consumer,United States,South,Tennessee,Memphis,Office Supplies,Paper,449.74,167.82,10,0.0
+US-2024-100894,2024-10-11,2024-10-13,John Johnson,Corporate,United States,West,Nevada,Henderson,Furniture,Chairs,3556.12,541.14,9,0.0
+US-2024-100895,2022-04-06,2022-04-08,Sarah Anderson,Consumer,United States,South,Tennessee,Knoxville,Office Supplies,Labels,12.05,9.12,2,0.1
+US-2024-100896,2024-07-07,2024-07-11,David Rodriguez,Home Office,United States,South,Tennessee,Knoxville,Office Supplies,Labels,51.93,16.39,2,0.15
+US-2024-100897,2023-02-26,2023-03-05,Emily Miller,Home Office,United States,South,Georgia,Atlanta,Technology,Machines,1836.62,227.93,10,0.25
+US-2024-100898,2022-04-16,2022-04-20,Michael Wilson,Corporate,United States,South,Louisiana,New Orleans,Technology,Computers,1608.71,413.3,2,0.0
+US-2024-100899,2022-08-31,2022-09-06,Christopher Wilson,Consumer,United States,Central,Michigan,Detroit,Technology,Computers,4315.63,1073.71,2,0.0
+US-2024-100900,2022-01-27,2022-02-02,Ashley Rodriguez,Home Office,United States,East,New Jersey,Newark,Office Supplies,Fasteners,124.25,56.46,9,0.0
+US-2024-100901,2024-10-11,2024-10-15,Melissa Davis,Home Office,United States,West,Washington,Spokane,Technology,Computers,7906.26,1195.64,9,0.2
+US-2024-100902,2023-10-04,2023-10-09,John Jones,Consumer,United States,West,Oregon,Eugene,Technology,Computers,4337.09,548.69,3,0.25
+US-2024-100903,2024-04-04,2024-04-06,David Brown,Home Office,United States,South,Georgia,Augusta,Furniture,Tables,419.38,45.07,1,0.0
+US-2024-100904,2022-10-11,2022-10-18,Jessica Williams,Home Office,United States,East,Virginia,Norfolk,Furniture,Chairs,2923.74,207.95,6,0.15
+US-2024-100905,2022-02-03,2022-02-08,Michael Thomas,Consumer,United States,West,Washington,Seattle,Office Supplies,Paper,165.21,38.2,3,0.0
+US-2024-100906,2022-11-09,2022-11-10,Ashley Davis,Home Office,United States,West,California,Sacramento,Office Supplies,Binders,302.81,94.06,10,0.15
+US-2024-100907,2023-06-05,2023-06-08,Robert Rodriguez,Consumer,United States,Central,Ohio,Columbus,Furniture,Tables,4123.61,120.03,6,0.25
+US-2024-100908,2023-12-19,2023-12-21,John Wilson,Corporate,United States,West,Arizona,Tucson,Technology,Phones,5319.66,1343.97,9,0.0
+US-2024-100909,2022-02-24,2022-03-01,Sarah Thomas,Consumer,United States,East,Virginia,Virginia Beach,Furniture,Bookcases,258.92,7.39,2,0.15
+US-2024-100910,2023-06-13,2023-06-20,Christopher Johnson,Consumer,United States,Central,Illinois,Springfield,Office Supplies,Appliances,516.45,172.07,7,0.0
+US-2024-100911,2024-04-16,2024-04-22,Sarah Thomas,Consumer,United States,West,Nevada,Las Vegas,Furniture,Chairs,4421.05,424.05,7,0.1
+US-2024-100912,2024-12-12,2024-12-19,Jessica Martinez,Home Office,United States,Central,Michigan,Detroit,Furniture,Chairs,3497.35,521.59,7,0.0
+US-2024-100913,2024-01-07,2024-01-13,Christopher Wilson,Consumer,United States,East,New Jersey,Newark,Technology,Computers,9373.41,1389.25,10,0.2
+US-2024-100914,2022-12-31,2023-01-04,John Martinez,Corporate,United States,West,Washington,Spokane,Furniture,Tables,1944.07,129.96,5,0.15
+US-2024-100915,2022-06-28,2022-06-30,William Smith,Home Office,United States,South,Louisiana,Baton Rouge,Technology,Accessories,264.72,61.85,1,0.0
+US-2024-100916,2022-12-08,2022-12-09,Amanda Rodriguez,Home Office,United States,Central,Illinois,Springfield,Technology,Computers,11259.83,2240.32,7,0.1
+US-2024-100917,2022-10-25,2022-10-28,John Rodriguez,Corporate,United States,West,Arizona,Tucson,Furniture,Furnishings,526.89,86.81,3,0.0
+US-2024-100918,2024-02-15,2024-02-16,Ashley Martinez,Consumer,United States,West,Nevada,Reno,Office Supplies,Art,63.91,34.77,1,0.15
+US-2024-100919,2022-07-21,2022-07-22,Sarah Williams,Home Office,United States,South,Georgia,Savannah,Office Supplies,Appliances,675.26,133.82,3,0.25
+US-2024-100920,2023-01-18,2023-01-19,William Williams,Corporate,United States,East,Virginia,Richmond,Office Supplies,Appliances,84.93,8.37,1,0.1
+US-2024-100921,2024-08-25,2024-08-27,Christopher Davis,Home Office,United States,Central,Illinois,Springfield,Technology,Accessories,476.11,51.41,5,0.25
+US-2024-100922,2023-03-21,2023-03-26,David Davis,Home Office,United States,West,California,San Diego,Technology,Machines,3712.59,922.87,10,0.0
+US-2024-100923,2024-10-16,2024-10-18,David Smith,Consumer,United States,East,Virginia,Richmond,Office Supplies,Paper,166.11,66.52,6,0.0
+US-2024-100924,2022-04-11,2022-04-15,John Anderson,Home Office,United States,South,Georgia,Atlanta,Office Supplies,Paper,526.57,197.27,9,0.0
+US-2024-100925,2023-06-17,2023-06-18,John Smith,Home Office,United States,West,Arizona,Phoenix,Technology,Phones,7484.24,1865.27,10,0.0
+US-2024-100926,2022-08-13,2022-08-17,Jessica Garcia,Home Office,United States,South,Louisiana,Shreveport,Office Supplies,Labels,127.59,38.53,5,0.25
+US-2024-100927,2024-05-28,2024-06-01,John Jones,Consumer,United States,East,Pennsylvania,Pittsburgh,Office Supplies,Storage,928.65,320.44,5,0.0
+US-2024-100928,2023-12-21,2023-12-27,William Johnson,Corporate,United States,South,Tennessee,Nashville,Furniture,Chairs,5181.9,763.97,8,0.0
+US-2024-100929,2024-08-04,2024-08-06,Michael Martinez,Consumer,United States,West,California,San Diego,Technology,Accessories,1054.18,227.72,4,0.1
+US-2024-100930,2024-07-19,2024-07-21,Christopher Smith,Consumer,United States,Central,Ohio,Columbus,Technology,Accessories,747.82,180.99,5,0.0
+US-2024-100931,2023-01-04,2023-01-07,Amanda Jones,Home Office,United States,West,California,San Francisco,Office Supplies,Fasteners,6.07,19.93,1,0.0
+US-2024-100932,2024-06-30,2024-07-04,Emily Smith,Corporate,United States,Central,Texas,Austin,Furniture,Tables,1654.0,244.27,3,0.0
+US-2024-100933,2022-09-28,2022-09-30,Jennifer Smith,Consumer,United States,Central,Wisconsin,Green Bay,Furniture,Bookcases,1818.69,282.85,6,0.0
+US-2024-100934,2023-04-06,2023-04-12,Emily Hernandez,Home Office,United States,East,Massachusetts,Boston,Furniture,Furnishings,2071.61,315.1,10,0.0
+US-2024-100935,2022-01-14,2022-01-16,James Hernandez,Corporate,United States,West,Nevada,Henderson,Technology,Computers,12332.86,3095.02,5,0.0
+US-2024-100936,2023-10-24,2023-10-27,Jessica Jones,Consumer,United States,Central,Michigan,Grand Rapids,Office Supplies,Labels,25.79,19.6,1,0.25
+US-2024-100937,2022-12-18,2022-12-20,Jennifer Hernandez,Home Office,United States,West,California,San Diego,Technology,Accessories,453.52,67.65,2,0.2
+US-2024-100938,2022-10-18,2022-10-23,Sarah Smith,Consumer,United States,West,Nevada,Henderson,Technology,Phones,5737.77,1438.47,10,0.0
+US-2024-100939,2022-03-03,2022-03-09,Jennifer Lopez,Consumer,United States,West,Washington,Spokane,Furniture,Bookcases,1485.6,215.96,5,0.0
+US-2024-100940,2022-10-30,2022-10-31,John Garcia,Home Office,United States,East,Massachusetts,Worcester,Technology,Accessories,428.72,83.67,4,0.1
+US-2024-100941,2023-07-14,2023-07-19,Michael Williams,Corporate,United States,South,Georgia,Savannah,Technology,Accessories,155.41,4.56,2,0.2
+US-2024-100942,2024-04-08,2024-04-14,David Jones,Consumer,United States,West,Nevada,Reno,Furniture,Chairs,1208.3,161.92,2,0.0
+US-2024-100943,2023-02-18,2023-02-21,Daniel Lopez,Home Office,United States,West,Washington,Tacoma,Office Supplies,Labels,4.16,-13.94,1,0.25
+US-2024-100944,2023-06-04,2023-06-06,Melissa Anderson,Consumer,United States,East,Virginia,Richmond,Technology,Accessories,841.2,198.57,3,0.0
+US-2024-100945,2022-01-18,2022-01-19,William Wilson,Corporate,United States,South,Florida,Miami,Technology,Phones,4261.06,624.18,5,0.2
+US-2024-100946,2024-07-23,2024-07-30,Jessica Thomas,Home Office,United States,West,Nevada,Reno,Office Supplies,Art,468.14,145.43,5,0.0
+US-2024-100947,2023-11-01,2023-11-04,Jennifer Thomas,Home Office,United States,South,Tennessee,Memphis,Technology,Computers,6223.51,937.1,6,0.2
+US-2024-100948,2022-01-17,2022-01-21,Melissa Hernandez,Consumer,United States,Central,Michigan,Detroit,Office Supplies,Envelopes,174.15,37.78,5,0.2
+US-2024-100949,2023-02-28,2023-03-04,David Jones,Home Office,United States,West,Nevada,Las Vegas,Technology,Machines,6444.62,1618.06,10,0.0
+US-2024-100950,2022-01-03,2022-01-07,Christopher Lopez,Consumer,United States,Central,Illinois,Springfield,Furniture,Tables,1947.24,213.87,9,0.1
+US-2024-100951,2022-05-08,2022-05-15,Melissa Johnson,Consumer,United States,Central,Wisconsin,Madison,Technology,Accessories,2631.95,653.57,9,0.0
+US-2024-100952,2024-09-08,2024-09-12,Emily Anderson,Corporate,United States,West,California,Sacramento,Furniture,Bookcases,1003.99,53.79,3,0.2
+US-2024-100953,2022-07-14,2022-07-21,Robert Thomas,Home Office,United States,South,North Carolina,Greensboro,Technology,Computers,4780.0,1187.28,3,0.0
+US-2024-100954,2024-08-12,2024-08-15,Jessica Williams,Corporate,United States,Central,Texas,San Antonio,Office Supplies,Storage,1441.78,487.18,8,0.0
+US-2024-100955,2022-09-13,2022-09-16,Melissa Johnson,Home Office,United States,Central,Wisconsin,Milwaukee,Office Supplies,Appliances,3264.0,888.78,10,0.15
+US-2024-100956,2022-02-15,2022-02-17,William Smith,Home Office,United States,East,New Jersey,Jersey City,Office Supplies,Envelopes,395.95,127.44,8,0.0
+US-2024-100957,2024-06-06,2024-06-07,Melissa Jones,Home Office,United States,Central,Ohio,Cleveland,Office Supplies,Appliances,2054.07,574.17,7,0.15
+US-2024-100958,2022-07-25,2022-07-27,James Thomas,Consumer,United States,South,Florida,Miami,Technology,Phones,1893.03,269.68,2,0.2
+US-2024-100959,2024-08-10,2024-08-13,Robert Smith,Home Office,United States,West,California,San Diego,Technology,Machines,1947.3,330.52,10,0.15
+US-2024-100960,2023-12-02,2023-12-03,Ashley Johnson,Corporate,United States,Central,Ohio,Cleveland,Office Supplies,Envelopes,296.33,115.24,9,0.0
+US-2024-100961,2023-09-15,2023-09-17,John Wilson,Home Office,United States,Central,Michigan,Lansing,Office Supplies,Storage,76.75,9.41,1,0.2
+US-2024-100962,2023-06-29,2023-07-01,Jessica Johnson,Home Office,United States,East,New Jersey,Jersey City,Office Supplies,Labels,247.0,85.89,8,0.0
+US-2024-100963,2023-02-17,2023-02-19,Melissa Lopez,Home Office,United States,West,Nevada,Las Vegas,Furniture,Chairs,3828.54,386.51,5,0.1
+US-2024-100964,2022-11-01,2022-11-04,Jessica Jones,Consumer,United States,South,Louisiana,New Orleans,Furniture,Furnishings,1594.23,250.24,10,0.0
+US-2024-100965,2022-11-03,2022-11-09,Jessica Anderson,Consumer,United States,East,New Jersey,Jersey City,Furniture,Furnishings,384.78,35.38,5,0.2
+US-2024-100966,2023-12-23,2023-12-25,David Garcia,Corporate,United States,South,Louisiana,New Orleans,Office Supplies,Envelopes,147.58,59.21,7,0.0
+US-2024-100967,2022-09-05,2022-09-08,Sarah Jones,Consumer,United States,Central,Ohio,Cincinnati,Technology,Computers,8231.41,2055.94,6,0.0
+US-2024-100968,2022-05-12,2022-05-18,Michael Thomas,Home Office,United States,Central,Wisconsin,Milwaukee,Technology,Machines,5048.83,896.83,10,0.15
+US-2024-100969,2024-09-08,2024-09-11,James Garcia,Home Office,United States,Central,Texas,San Antonio,Technology,Machines,510.18,117.26,1,0.1
+US-2024-100970,2023-11-18,2023-11-25,William Wilson,Home Office,United States,Central,Ohio,Columbus,Office Supplies,Envelopes,336.67,112.49,6,0.0
+US-2024-100971,2023-01-26,2023-02-01,Ashley Jones,Consumer,United States,West,Arizona,Phoenix,Technology,Computers,8568.64,2158.69,9,0.0
+US-2024-100972,2024-05-10,2024-05-13,Sarah Davis,Corporate,United States,South,Georgia,Augusta,Furniture,Bookcases,360.64,24.02,3,0.15
+US-2024-100973,2022-04-16,2022-04-21,Melissa Brown,Consumer,United States,East,Virginia,Norfolk,Technology,Machines,2410.91,596.19,7,0.0
+US-2024-100974,2022-10-14,2022-10-20,David Brown,Consumer,United States,West,Nevada,Las Vegas,Furniture,Chairs,880.07,129.57,2,0.0
+US-2024-100975,2023-01-25,2023-01-29,Robert Garcia,Consumer,United States,West,California,Sacramento,Furniture,Furnishings,812.72,61.04,7,0.15
+US-2024-100976,2023-04-16,2023-04-17,John Anderson,Consumer,United States,East,Virginia,Virginia Beach,Office Supplies,Fasteners,15.99,19.48,3,0.2
+US-2024-100977,2023-07-03,2023-07-04,Amanda Anderson,Corporate,United States,Central,Wisconsin,Milwaukee,Furniture,Furnishings,1853.62,277.11,10,0.0
+US-2024-100978,2023-01-24,2023-01-29,Jennifer Lopez,Consumer,United States,Central,Wisconsin,Madison,Office Supplies,Envelopes,113.39,46.32,4,0.1
+US-2024-100979,2022-10-16,2022-10-21,Sarah Smith,Corporate,United States,South,Georgia,Savannah,Technology,Phones,3217.66,807.5,4,0.0
+US-2024-100980,2023-04-14,2023-04-21,John Miller,Home Office,United States,West,Nevada,Las Vegas,Technology,Machines,1888.61,281.25,4,0.2
+US-2024-100981,2022-04-03,2022-04-08,Jessica Johnson,Corporate,United States,South,Georgia,Atlanta,Furniture,Bookcases,1670.46,136.18,9,0.15
+US-2024-100982,2023-11-29,2023-12-06,John Thomas,Home Office,United States,East,New Jersey,Trenton,Technology,Accessories,1038.59,245.86,5,0.0
+US-2024-100983,2022-04-14,2022-04-16,Melissa Johnson,Corporate,United States,East,Virginia,Richmond,Technology,Accessories,61.26,22.85,2,0.2
+US-2024-100984,2022-12-22,2022-12-27,Jessica Rodriguez,Consumer,United States,South,Georgia,Augusta,Furniture,Furnishings,1696.46,129.17,9,0.15
+US-2024-100985,2023-07-21,2023-07-22,John Lopez,Consumer,United States,Central,Michigan,Detroit,Furniture,Chairs,632.15,91.18,1,0.0
+US-2024-100986,2023-04-18,2023-04-24,Jennifer Brown,Corporate,United States,West,Arizona,Tucson,Technology,Phones,3310.17,824.37,4,0.0
+US-2024-100987,2023-02-23,2023-02-26,Melissa Thomas,Home Office,United States,Central,Illinois,Naperville,Technology,Machines,3979.97,1002.27,6,0.0
+US-2024-100988,2023-03-30,2023-04-02,Christopher Rodriguez,Corporate,United States,South,Louisiana,Baton Rouge,Office Supplies,Art,303.21,91.85,5,0.15
+US-2024-100989,2023-05-30,2023-05-31,Michael Johnson,Home Office,United States,South,Georgia,Savannah,Furniture,Furnishings,1988.77,168.03,9,0.15
+US-2024-100990,2024-04-14,2024-04-15,Sarah Smith,Corporate,United States,East,New York,New York City,Technology,Computers,13020.99,2264.35,8,0.15
+US-2024-100991,2022-12-10,2022-12-14,Jessica Martinez,Consumer,United States,East,Massachusetts,Boston,Furniture,Furnishings,204.81,23.57,1,0.2
+US-2024-100992,2023-05-21,2023-05-28,James Anderson,Corporate,United States,South,Tennessee,Nashville,Furniture,Furnishings,762.38,56.17,5,0.2
+US-2024-100993,2024-06-15,2024-06-21,Emily Lopez,Consumer,United States,South,North Carolina,Greensboro,Technology,Computers,6709.05,1010.38,6,0.2
+US-2024-100994,2023-08-07,2023-08-09,Christopher Lopez,Corporate,United States,East,Virginia,Richmond,Office Supplies,Binders,79.18,47.1,2,0.0
+US-2024-100995,2023-03-30,2023-04-04,Robert Wilson,Consumer,United States,West,Nevada,Henderson,Office Supplies,Binders,36.47,11.36,2,0.1
+US-2024-100996,2024-12-15,2024-12-20,Daniel Williams,Home Office,United States,West,Washington,Spokane,Technology,Accessories,1738.67,440.86,9,0.0
+US-2024-100997,2022-04-20,2022-04-22,Melissa Davis,Consumer,United States,East,New York,Buffalo,Technology,Accessories,934.0,100.41,10,0.25
+US-2024-100998,2023-12-27,2023-12-28,Sarah Garcia,Consumer,United States,Central,Ohio,Columbus,Office Supplies,Paper,168.78,66.62,3,0.0
+US-2024-100999,2023-12-21,2023-12-26,Emily Martinez,Corporate,United States,East,New Jersey,Trenton,Technology,Phones,177.14,41.47,1,0.25
